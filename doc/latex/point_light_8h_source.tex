@@ -1,0 +1,26 @@
+\doxysection{point\+Light.\+h}
+\hypertarget{point_light_8h_source}{}\label{point_light_8h_source}\index{cg/engine/pointLight.h@{cg/engine/pointLight.h}}
+\mbox{\hyperlink{point_light_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#ifndef\ POINT\_LIGHT}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ POINT\_LIGHT}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_point_light_abd1ca739b14a7fdc5c8d6b9233c5c7e4}{PointLight}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_light}{Eng::Light}}}
+\DoxyCodeLine{00020\ \{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{class_point_light_abd1ca739b14a7fdc5c8d6b9233c5c7e4}{PointLight}}(\textcolor{keyword}{const}\ std::string\ name,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ lightNumber,\ \textcolor{keyword}{const}\ glm::vec4\ ambient,\ \textcolor{keyword}{const}\ glm::vec4\ diffuse,\ \textcolor{keyword}{const}\ glm::vec4\ specular,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ cutOff\ =\ 180.0f);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \ \mbox{\hyperlink{class_point_light_aa12d9005d5372dbbe655a82231634341}{\string~PointLight}}()\ \{\};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_point_light_ac7642b75977211751551c8314aa57e65}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{float}\ cutOff;}
+\DoxyCodeLine{00053\ \};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

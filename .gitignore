@@ -1,0 +1,11 @@
+.vs
+.vscode
+/x64
+/client/x64
+/engine/x64
+/test/x64
+*.o
+*.so
+*.a
+obj
+bin

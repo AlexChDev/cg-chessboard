@@ -1,0 +1,204 @@
+\doxysection{Eng\+::List Class Reference}
+\hypertarget{class_eng_1_1_list}{}\label{class_eng_1_1_list}\index{Eng::List@{Eng::List}}
+
+
+Manages a collection of \doxylink{class_eng_1_1_node}{Node} objects for rendering and interaction.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::List\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_eng_1_1_list}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_list_ad7402a33c8086b52cff95a41d7a09c40}{List}} ()
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_list}{List} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_list_ac3629f92d36bfcdf397776c48fac2d48}{add\+Entry}} (\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}node)
+\begin{DoxyCompactList}\small\item\em Adds a \doxylink{class_eng_1_1_node}{Node} to the list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_list_ad1f5b32651cf6244fcfe5f1a38cff67a}{pop\+Entry}} ()
+\begin{DoxyCompactList}\small\item\em Pop the last \doxylink{class_eng_1_1_node}{Node} in the list. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_list_aeb90cf2549280bf22cfcc98a06b786d9}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Renders all \doxylink{class_eng_1_1_node}{Node} objects in the list. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_list_a88647622fafd9ad0a4c345d0722f5409}{get\+Object}} (int index)
+\begin{DoxyCompactList}\small\item\em Retrieves a \doxylink{class_eng_1_1_node}{Node} object from the list by its index. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_list_a8caa49e026d2bf3b2815720de8254a8f}{get\+Object\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Get a \doxylink{class_eng_1_1_node}{Node} from the list based on its ID. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_eng_1_1_list_ab27aa0ccdafb47ea2fcf53bc7a3c8fb8}{size}} ()
+\begin{DoxyCompactList}\small\item\em Gets the number of \doxylink{class_eng_1_1_node}{Node} objects in the list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_list_a62a86e10ea71de48660d4d554f6ffed4}{remove\+By\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Remove the \doxylink{class_eng_1_1_node}{Node} with the ID equal to id. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_list_a685a2a35700024e34a7831f31e4526ce}{add\+Node}} (\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}node)
+\begin{DoxyCompactList}\small\item\em adds a \doxylink{class_eng_1_1_node}{Node} to the end of the list. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages a collection of \doxylink{class_eng_1_1_node}{Node} objects for rendering and interaction. 
+
+Inherits from the \doxylink{class_eng_1_1_object}{Object} class. This class is designed to handle a list of \doxylink{class_eng_1_1_node}{Node} objects, providing functionalities to add, render, and manage these nodes in a 3D graphics environment. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eng_1_1_list_ad7402a33c8086b52cff95a41d7a09c40}\index{Eng::List@{Eng::List}!List@{List}}
+\index{List@{List}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{List()}{List()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_ad7402a33c8086b52cff95a41d7a09c40} 
+Eng\+::\+List\+::\+List (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor for the \doxylink{class_eng_1_1_list}{List} class. 
+
+Initializes a new instance of the \doxylink{class_eng_1_1_list}{List} class. The constructor is empty as the initialization of the list is handled automatically. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_list_ac3629f92d36bfcdf397776c48fac2d48}\index{Eng::List@{Eng::List}!addEntry@{addEntry}}
+\index{addEntry@{addEntry}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{addEntry()}{addEntry()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_ac3629f92d36bfcdf397776c48fac2d48} 
+void Eng\+::\+List\+::add\+Entry (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}}]{node}{}\end{DoxyParamCaption})}
+
+
+
+Adds a \doxylink{class_eng_1_1_node}{Node} to the list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & A pointer to the \doxylink{class_eng_1_1_node}{Node} object to be added to the list. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_list_a685a2a35700024e34a7831f31e4526ce}\index{Eng::List@{Eng::List}!addNode@{addNode}}
+\index{addNode@{addNode}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{addNode()}{addNode()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_a685a2a35700024e34a7831f31e4526ce} 
+void Eng\+::\+List\+::add\+Node (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}}]{node}{}\end{DoxyParamCaption})}
+
+
+
+adds a \doxylink{class_eng_1_1_node}{Node} to the end of the list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em node} & A pointer to the \doxylink{class_eng_1_1_node}{Node} object to be added to the list \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_list_a88647622fafd9ad0a4c345d0722f5409}\index{Eng::List@{Eng::List}!getObject@{getObject}}
+\index{getObject@{getObject}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{getObject()}{getObject()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_a88647622fafd9ad0a4c345d0722f5409} 
+\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*} Eng\+::\+List\+::get\+Object (\begin{DoxyParamCaption}\item[{int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves a \doxylink{class_eng_1_1_node}{Node} object from the list by its index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the \doxylink{class_eng_1_1_node}{Node} object in the list. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the requested \doxylink{class_eng_1_1_node}{Node} object, or nullptr if the index is out of range. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_list_a8caa49e026d2bf3b2815720de8254a8f}\index{Eng::List@{Eng::List}!getObjectById@{getObjectById}}
+\index{getObjectById@{getObjectById}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{getObjectById()}{getObjectById()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_a8caa49e026d2bf3b2815720de8254a8f} 
+\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*} Eng\+::\+List\+::get\+Object\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Get a \doxylink{class_eng_1_1_node}{Node} from the list based on its ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID of the \doxylink{class_eng_1_1_node}{Node} to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The \doxylink{class_eng_1_1_node}{Node} with the specified ID. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_list_ad1f5b32651cf6244fcfe5f1a38cff67a}\index{Eng::List@{Eng::List}!popEntry@{popEntry}}
+\index{popEntry@{popEntry}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{popEntry()}{popEntry()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_ad1f5b32651cf6244fcfe5f1a38cff67a} 
+void Eng\+::\+List\+::pop\+Entry (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Pop the last \doxylink{class_eng_1_1_node}{Node} in the list. 
+
+\Hypertarget{class_eng_1_1_list_a62a86e10ea71de48660d4d554f6ffed4}\index{Eng::List@{Eng::List}!removeById@{removeById}}
+\index{removeById@{removeById}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{removeById()}{removeById()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_a62a86e10ea71de48660d4d554f6ffed4} 
+void Eng\+::\+List\+::remove\+By\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Remove the \doxylink{class_eng_1_1_node}{Node} with the ID equal to id. 
+
+\Hypertarget{class_eng_1_1_list_aeb90cf2549280bf22cfcc98a06b786d9}\index{Eng::List@{Eng::List}!render@{render}}
+\index{render@{render}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_aeb90cf2549280bf22cfcc98a06b786d9} 
+bool Eng\+::\+List\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Renders all \doxylink{class_eng_1_1_node}{Node} objects in the list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & A glm\+::mat4 representing the camera matrix used for rendering.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}{Eng\+::\+Object}}.
+
+\Hypertarget{class_eng_1_1_list_ab27aa0ccdafb47ea2fcf53bc7a3c8fb8}\index{Eng::List@{Eng::List}!size@{size}}
+\index{size@{size}!Eng::List@{Eng::List}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_list_ab27aa0ccdafb47ea2fcf53bc7a3c8fb8} 
+int Eng\+::\+List\+::size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets the number of \doxylink{class_eng_1_1_node}{Node} objects in the list. 
+
+\begin{DoxyReturn}{Returns}
+An integer representing the number of \doxylink{class_eng_1_1_node}{Node} objects in the list. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

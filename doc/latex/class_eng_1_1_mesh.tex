@@ -1,0 +1,264 @@
+\doxysection{Eng\+::Mesh Class Reference}
+\hypertarget{class_eng_1_1_mesh}{}\label{class_eng_1_1_mesh}\index{Eng::Mesh@{Eng::Mesh}}
+
+
+Represents a 3D mesh in a graphics environment.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::Mesh\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_eng_1_1_mesh}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_mesh_a20bee94d4ee024b1125a8fc9739567b3}{Mesh}} (std\+::string name, \mbox{\hyperlink{class_eng_1_1_material}{Eng\+::\+Material}} material)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_mesh}{Mesh} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_mesh_a408dc00e2762b380e494b4394e1529e2}{\texorpdfstring{$\sim$}{\string~}\+Mesh}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_mesh}{Mesh} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_mesh_ae0c5fd67744005667196706871d7c9de}{add\+Vertex}} (\mbox{\hyperlink{class_eng_1_1_vertex}{Eng\+::\+Vertex}} \texorpdfstring{$\ast$}{*}v, int \mbox{\hyperlink{class_eng_1_1_mesh_a188ba1d50afdb0c915a31198b909f6e6}{lod}})
+\begin{DoxyCompactList}\small\item\em Add a vertex to the mesh at a specific Level of Detail (LOD). \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_vertex}{Eng\+::\+Vertex}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_mesh_a4f44b263d41cb84da08f6a6d688c7ef7}{get\+Vertices}} (int \mbox{\hyperlink{class_eng_1_1_mesh_a188ba1d50afdb0c915a31198b909f6e6}{lod}})
+\begin{DoxyCompactList}\small\item\em Get the vertices of the mesh at a specific Level of Detail (LOD). \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_eng_1_1_mesh_aab95b72e5ba45f9a03af9125bf3dcc64}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the mesh. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_material}{Eng\+::\+Material}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_mesh_a0f69f86a78e48b4aea583b42b663f2dc}{get\+Material}} ()
+\begin{DoxyCompactList}\small\item\em Get the material associated with the mesh. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_mesh_ac9329074f704c640ec746adb22446787}{get\+Color\+Based\+On\+Id}} (int id)
+\begin{DoxyCompactList}\small\item\em Get the color of the mesh based on a specific ID. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}{Node}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}{\texorpdfstring{$\sim$}{\string~}\+Node}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}{get\+Transform}} () const
+\begin{DoxyCompactList}\small\item\em Get the transformation matrix of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89}{set\+Transform}} (glm\+::mat4 transform)
+\begin{DoxyCompactList}\small\item\em Sets the local transformation matrix of this node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}{get\+Final\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Get the final transformation matrix of the node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}{get\+Child\+At}} (int index)
+\begin{DoxyCompactList}\small\item\em Get the child node at a specific index. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}{get\+World\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Get the world position of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}{set\+World\+Position}} (glm\+::vec3 position)
+\begin{DoxyCompactList}\small\item\em Set the world position of the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}{add\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Add a child node to the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}{remove\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Remove a child node from the node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}{get\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the vector of child nodes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}{set\+Children}} (std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ children)
+\begin{DoxyCompactList}\small\item\em Set the vector of child nodes. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}{get\+Number\+Of\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}{get\+Parent}} ()
+\begin{DoxyCompactList}\small\item\em Get the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}{set\+Parent}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}parent)
+\begin{DoxyCompactList}\small\item\em Set the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}{set\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Set the scale factor of the node. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}{get\+Scale}} () const
+\begin{DoxyCompactList}\small\item\em Get the scale factor of the node. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_mesh_aeef309baf2d6c94838f2c8280110c37d}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_mesh}{Mesh} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{class_eng_1_1_mesh_a188ba1d50afdb0c915a31198b909f6e6}{lod}} = 0
+\begin{DoxyCompactList}\small\item\em Level of Detail (LOD) of the mesh. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a 3D mesh in a graphics environment. 
+
+Inherits from \doxylink{class_eng_1_1_node}{Node}. This class encapsulates a 3D mesh, which is a collection of vertices, and a material. It provides functionalities to add vertices, render the mesh, and manage its material and shadow casting properties. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eng_1_1_mesh_a20bee94d4ee024b1125a8fc9739567b3}\index{Eng::Mesh@{Eng::Mesh}!Mesh@{Mesh}}
+\index{Mesh@{Mesh}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{Mesh()}{Mesh()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_a20bee94d4ee024b1125a8fc9739567b3} 
+Eng\+::\+Mesh\+::\+Mesh (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{, }\item[{\mbox{\hyperlink{class_eng_1_1_material}{Eng\+::\+Material}}}]{material}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{class_eng_1_1_mesh}{Mesh} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & A std\+::string representing the name of the mesh.. \\
+\hline
+{\em material} & The material associated with the mesh. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_mesh_a408dc00e2762b380e494b4394e1529e2}\index{Eng::Mesh@{Eng::Mesh}!````~Mesh@{\texorpdfstring{$\sim$}{\string~}Mesh}}
+\index{````~Mesh@{\texorpdfstring{$\sim$}{\string~}Mesh}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Mesh()}{\string~Mesh()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_a408dc00e2762b380e494b4394e1529e2} 
+Eng\+::\+Mesh\+::\texorpdfstring{$\sim$}{\string~}\+Mesh (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{class_eng_1_1_mesh}{Mesh} class. 
+
+Cleans up resources used by the \doxylink{class_eng_1_1_mesh}{Mesh} instance. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_mesh_ae0c5fd67744005667196706871d7c9de}\index{Eng::Mesh@{Eng::Mesh}!addVertex@{addVertex}}
+\index{addVertex@{addVertex}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{addVertex()}{addVertex()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_ae0c5fd67744005667196706871d7c9de} 
+void Eng\+::\+Mesh\+::add\+Vertex (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_vertex}{Eng\+::\+Vertex}} \texorpdfstring{$\ast$}{*}}]{v}{, }\item[{int}]{lod}{}\end{DoxyParamCaption})}
+
+
+
+Add a vertex to the mesh at a specific Level of Detail (LOD). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & A pointer to the \doxylink{class_eng_1_1_vertex}{Vertex} object to be added. \\
+\hline
+{\em lod} & An integer representing the level of detail at which this vertex is added. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_mesh_ac9329074f704c640ec746adb22446787}\index{Eng::Mesh@{Eng::Mesh}!getColorBasedOnId@{getColorBasedOnId}}
+\index{getColorBasedOnId@{getColorBasedOnId}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{getColorBasedOnId()}{getColorBasedOnId()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_ac9329074f704c640ec746adb22446787} 
+glm\+::vec4 Eng\+::\+Mesh\+::get\+Color\+Based\+On\+Id (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Get the color of the mesh based on a specific ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The ID to retrieve the color for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The color corresponding to the provided ID. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_mesh_a0f69f86a78e48b4aea583b42b663f2dc}\index{Eng::Mesh@{Eng::Mesh}!getMaterial@{getMaterial}}
+\index{getMaterial@{getMaterial}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{getMaterial()}{getMaterial()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_a0f69f86a78e48b4aea583b42b663f2dc} 
+\mbox{\hyperlink{class_eng_1_1_material}{Eng\+::\+Material}} \texorpdfstring{$\ast$}{*} Eng\+::\+Mesh\+::get\+Material (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the material associated with the mesh. 
+
+\begin{DoxyReturn}{Returns}
+A pointer to the material. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_mesh_a4f44b263d41cb84da08f6a6d688c7ef7}\index{Eng::Mesh@{Eng::Mesh}!getVertices@{getVertices}}
+\index{getVertices@{getVertices}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{getVertices()}{getVertices()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_a4f44b263d41cb84da08f6a6d688c7ef7} 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_vertex}{Eng\+::\+Vertex}} \texorpdfstring{$\ast$}{*} $>$ Eng\+::\+Mesh\+::get\+Vertices (\begin{DoxyParamCaption}\item[{int}]{lod}{}\end{DoxyParamCaption})}
+
+
+
+Get the vertices of the mesh at a specific Level of Detail (LOD). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em lod} & An integer representing the level of detail.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of pointers to \doxylink{class_eng_1_1_vertex}{Vertex} objects. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_mesh_aab95b72e5ba45f9a03af9125bf3dcc64}\index{Eng::Mesh@{Eng::Mesh}!render@{render}}
+\index{render@{render}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_aab95b72e5ba45f9a03af9125bf3dcc64} 
+virtual bool Eng\+::\+Mesh\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the mesh. 
+
+This function renders the mesh based on the given transformation matrix.
+
+
+\begin{DoxyParams}{Parameters}
+{\em camera\+Inv} & A glm\+::mat4 representing the inverse of the camera\textquotesingle{}s matrix. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}{Eng\+::\+Node}}.
+
+\Hypertarget{class_eng_1_1_mesh_aeef309baf2d6c94838f2c8280110c37d}\index{Eng::Mesh@{Eng::Mesh}!test@{test}}
+\index{test@{test}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{test()}{test()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_aeef309baf2d6c94838f2c8280110c37d} 
+static int Eng\+::\+Mesh\+::test (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Test method for the \doxylink{class_eng_1_1_mesh}{Mesh} class. 
+
+\begin{DoxyReturn}{Returns}
+An integer indicating the result of the test. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_eng_1_1_mesh_a188ba1d50afdb0c915a31198b909f6e6}\index{Eng::Mesh@{Eng::Mesh}!lod@{lod}}
+\index{lod@{lod}!Eng::Mesh@{Eng::Mesh}}
+\doxysubsubsection{\texorpdfstring{lod}{lod}}
+{\footnotesize\ttfamily \label{class_eng_1_1_mesh_a188ba1d50afdb0c915a31198b909f6e6} 
+int Eng\+::\+Mesh\+::lod = 0\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Level of Detail (LOD) of the mesh. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

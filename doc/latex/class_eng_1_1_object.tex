@@ -1,0 +1,165 @@
+\doxysection{Eng\+::Object Class Reference}
+\hypertarget{class_eng_1_1_object}{}\label{class_eng_1_1_object}\index{Eng::Object@{Eng::Object}}
+
+
+\doxylink{class_eng_1_1_base}{Base} class for objects in a 3D graphics environment.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::Object\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=9.000000cm]{class_eng_1_1_object}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}{render}} (glm\+::mat4 transform)=0
+\begin{DoxyCompactList}\small\item\em Render function for the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{class_eng_1_1_base}{Base} class for objects in a 3D graphics environment. 
+
+This class serves as a base for various objects in a 3D graphics context. It provides fundamental attributes like ID and name, along with a basic render method. It is designed to be extended by other specific classes that require these basic properties.
+
+\begin{DoxyAuthor}{Author}
+Gabriele Franzetti (C) SUPSI \mbox{[}\href{mailto:gabriele.franzetti@student.supsi.ch}{\texttt{ gabriele.\+franzetti@student.\+supsi.\+ch}}\mbox{]} 
+
+Davide Maira (C) SUPSI \mbox{[}\href{mailto:davide.maira@student.supsi.ch}{\texttt{ davide.\+maira@student.\+supsi.\+ch}}\mbox{]} 
+
+Alex Chorny (C) SUPSI \mbox{[}\href{mailto:alex.chorny@student.supsi.ch}{\texttt{ alex.\+chorny@student.\+supsi.\+ch}}\mbox{]} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}\index{Eng::Object@{Eng::Object}!getId@{getId}}
+\index{getId@{getId}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c} 
+unsigned int Eng\+::\+Object\+::get\+Id (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets the ID of the object. 
+
+\begin{DoxyReturn}{Returns}
+An integer representing the ID of the object. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}\index{Eng::Object@{Eng::Object}!getName@{getName}}
+\index{getName@{getName}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba} 
+std\+::string Eng\+::\+Object\+::get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Gets the name of the object. 
+
+\begin{DoxyReturn}{Returns}
+A std\+::string representing the name of the object. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}\index{Eng::Object@{Eng::Object}!getNextId@{getNextId}}
+\index{getNextId@{getNextId}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{getNextId()}{getNextId()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0} 
+unsigned int Eng\+::\+Object\+::get\+Next\+Id (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Static method to get the next available ID for an object. 
+
+\begin{DoxyReturn}{Returns}
+An integer representing the next available ID. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}\index{Eng::Object@{Eng::Object}!render@{render}}
+\index{render@{render}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab} 
+virtual bool Eng\+::\+Object\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Render function for the object. 
+
+This function is a pure virtual function that must be implemented by derived classes.
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix for rendering the object.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_directional_light_ab445d00e69d1670268277e8618a1a841}{Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_directional_light_a040c73e54570bf6de3fda9e3f0c06b34}{Eng\+::\+Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_light_a3c84978b11814ded24de40d50ffd9038}{Eng\+::\+Light}}, \mbox{\hyperlink{class_eng_1_1_list_aeb90cf2549280bf22cfcc98a06b786d9}{Eng\+::\+List}}, \mbox{\hyperlink{class_eng_1_1_material_ac6db2e117a7c78c019b882f686822126}{Eng\+::\+Material}}, \mbox{\hyperlink{class_eng_1_1_mesh_aab95b72e5ba45f9a03af9125bf3dcc64}{Eng\+::\+Mesh}}, \mbox{\hyperlink{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}{Eng\+::\+Node}}, \mbox{\hyperlink{class_eng_1_1_point_light_abe47022687bb361628e46ee8f676186b}{Eng\+::\+Point\+Light}}, \mbox{\hyperlink{class_eng_1_1_shadow_a1fd461cf9232e90da68d51753901970a}{Eng\+::\+Shadow}}, \mbox{\hyperlink{class_eng_1_1_spot_light_a22bba9a3946223261f4be56009a3ecc1}{Eng\+::\+Spot\+Light}}, \mbox{\hyperlink{class_eng_1_1_texture_adac2daaef91760265b2caa17ce8c63b3}{Eng\+::\+Texture}}, \mbox{\hyperlink{class_light_af3e8009e6b15b506bc2b2c21c91084cf}{Light}}, \mbox{\hyperlink{class_list_aea0c5b08ce4c8177bf7b9aefd786fb14}{List}}, \mbox{\hyperlink{class_material_aa6a1aeb61699d8ea5b8e90e9aabd39cb}{Material}}, \mbox{\hyperlink{class_mesh_afbc18b96214df0a9df501a59be6e3887}{Mesh}}, \mbox{\hyperlink{class_node_ad7a403ff6822371623fe0b4cb6330913}{Node}}, \mbox{\hyperlink{class_point_light_ac7642b75977211751551c8314aa57e65}{Point\+Light}}, \mbox{\hyperlink{class_shadow_af95799d950e8b6cffe5c4fea4b6c25a9}{Shadow}}, \mbox{\hyperlink{class_spot_light_a5c567d7787b22c696237e831a743147f}{Spot\+Light}}, and \mbox{\hyperlink{class_texture_a388ece5971e2b374b29c7aa384276ae7}{Texture}}.
+
+\Hypertarget{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}\index{Eng::Object@{Eng::Object}!setId@{setId}}
+\index{setId@{setId}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{setId()}{setId()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877} 
+void Eng\+::\+Object\+::set\+Id (\begin{DoxyParamCaption}\item[{unsigned int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Set the ID of the object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The new ID for the object. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}\index{Eng::Object@{Eng::Object}!setName@{setName}}
+\index{setName@{setName}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e} 
+void Eng\+::\+Object\+::set\+Name (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the name of the object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & A std\+::string representing the new name of the object. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}\index{Eng::Object@{Eng::Object}!idCounter@{idCounter}}
+\index{idCounter@{idCounter}!Eng::Object@{Eng::Object}}
+\doxysubsubsection{\texorpdfstring{idCounter}{idCounter}}
+{\footnotesize\ttfamily \label{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014} 
+unsigned int Eng\+::\+Object\+::id\+Counter\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Counter for generating unique IDs. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

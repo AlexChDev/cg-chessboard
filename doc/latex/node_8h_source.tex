@@ -1,0 +1,60 @@
+\doxysection{node.\+h}
+\hypertarget{node_8h_source}{}\label{node_8h_source}\index{cg/engine/node.h@{cg/engine/node.h}}
+\mbox{\hyperlink{node_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once\ }}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00017\ \ \textcolor{comment}{//\ NODE\ CLASS\ //}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_object}{Eng::Object}}\ \{}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00029\ \ \ \ \mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}(std::string\ name);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00034\ \ \ \ \mbox{\hyperlink{class_node_aa0840c3cb5c7159be6d992adecd2097c}{\string~Node}}();}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00041\ \ \ \ glm::mat4\ \mbox{\hyperlink{class_node_a31f8763ea8659b0485ded3cfb0821e05}{getTransform}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00048\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_a30facf17244e507ea0431a381ddcef73}{setTransform}}(glm::mat4\ transform);}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00055\ \ \ \ glm::mat4\ \mbox{\hyperlink{class_node_a89f137ff4d4853bdc509397063bdfbec}{getFinalMatrix}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00064\ \ \ \ \mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ \mbox{\hyperlink{class_node_aada1397339f3a5de376daf5570357ae2}{getChildAt}}(\textcolor{keywordtype}{int}\ index);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00071\ \ \ \ glm::vec3\ \mbox{\hyperlink{class_node_ae230a13798f81414406d3a3e1c2a6bad}{getWorldPosition}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00078\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_ad79cd313e1dc7029054bdefcd4409530}{setWorldPosition}}(glm::vec3\ position);}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00087\ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_node_abf6d5a02f2f901c46d78a75a102ab553}{addChild}}(\mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ child);}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00096\ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_node_ab30a3877f3421084ad5cbf4244864924}{removeChild}}(\mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ child);}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00103\ \ \ \ std::vector<Node*>\ \mbox{\hyperlink{class_node_a17e90a43495d1a0347bb90c06c4c55b1}{getChildren}}();}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00110\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_a6e5d2afd0f27dc8f5b42e05c9f56954e}{setChildren}}(std::vector<Node*>\ children);}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00117\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_node_a802b2f8f4685f5ae0bae5d104e5592de}{getNumberOfChildren}}();}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00124\ \ \ \ \mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ \mbox{\hyperlink{class_node_a220a8d64cb0df1cce083ed38c1260615}{getParent}}();}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00131\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_ab5f0786bcb59591c528efb0b776797fc}{setParent}}(\mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ parent);}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00137\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_node_acf0955a52f51a9d6c8b0c9267b1e8668}{setScale}}(\textcolor{keywordtype}{float}\ scale);}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00143\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_node_ac9926440d4edab1020d348a2b950307c}{getScale}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00152\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_node_ad7a403ff6822371623fe0b4cb6330913}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00153\ }
+\DoxyCodeLine{00158\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_node_a97b7b50e24f8904ad0601987d4d81065}{test}}();}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00161\ \textcolor{keyword}{private}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00163\ \ \ \ std::vector<Node*>\ children;\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00164\ \ \ \ glm::mat4\ transform\ =\ glm::mat4(1.0f);\ \ \ }
+\DoxyCodeLine{00165\ \ \ \ \mbox{\hyperlink{class_node_afceb8877cfab44e0eda5ae3a88513242}{Node}}*\ parent;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00166\ \ \ \ \textcolor{keywordtype}{float}\ scale;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00167\ }
+\DoxyCodeLine{00168\ \};}
+
+\end{DoxyCode}

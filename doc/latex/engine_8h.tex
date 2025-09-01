@@ -1,0 +1,180 @@
+\doxysection{cg/engine/engine.h File Reference}
+\hypertarget{engine_8h}{}\label{engine_8h}\index{cg/engine/engine.h@{cg/engine/engine.h}}
+
+
+A simple graphical engine library.  
+
+
+{\ttfamily \#include $<$glm/glm.\+hpp$>$}\newline
+{\ttfamily \#include $<$glm/gtc/matrix\+\_\+transform.\+hpp$>$}\newline
+{\ttfamily \#include $<$glm/gtc/type\+\_\+ptr.\+hpp$>$}\newline
+{\ttfamily \#include $<$glm/gtc/packing.\+hpp$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$memory$>$}\newline
+{\ttfamily \#include $<$list$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$map$>$}\newline
+{\ttfamily \#include $<$functional$>$}\newline
+{\ttfamily \#include "{}object.\+h"{}}\newline
+{\ttfamily \#include "{}vertex.\+h"{}}\newline
+{\ttfamily \#include "{}texture.\+h"{}}\newline
+{\ttfamily \#include "{}material.\+h"{}}\newline
+{\ttfamily \#include "{}node.\+h"{}}\newline
+{\ttfamily \#include "{}list.\+h"{}}\newline
+{\ttfamily \#include "{}light.\+h"{}}\newline
+{\ttfamily \#include "{}mesh.\+h"{}}\newline
+{\ttfamily \#include "{}camera.\+h"{}}\newline
+{\ttfamily \#include "{}directional\+Light.\+h"{}}\newline
+{\ttfamily \#include "{}point\+Light.\+h"{}}\newline
+{\ttfamily \#include "{}spot\+Light.\+h"{}}\newline
+{\ttfamily \#include "{}ovo\+Reader.\+h"{}}\newline
+{\ttfamily \#include "{}ov\+Light.\+h"{}}\newline
+{\ttfamily \#include "{}ov\+Object.\+h"{}}\newline
+{\ttfamily \#include "{}ov\+Mesh.\+h"{}}\newline
+{\ttfamily \#include "{}shadow.\+h"{}}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_base}{Base} class for objects in a 3D graphics environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_vertex}{Eng\+::\+Vertex}}
+\begin{DoxyCompactList}\small\item\em Represents a vertex in a 3D graphics environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_texture}{Eng\+::\+Texture}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_texture}{Texture} class, extends \doxylink{class_eng_1_1_object}{Object}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_material}{Eng\+::\+Material}}
+\begin{DoxyCompactList}\small\item\em Represents a material in a 3D graphics environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}
+\begin{DoxyCompactList}\small\item\em Represents a node in a scene graph for a 3D graphics environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_list}{Eng\+::\+List}}
+\begin{DoxyCompactList}\small\item\em Manages a collection of \doxylink{class_eng_1_1_node}{Node} objects for rendering and interaction. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_light}{Eng\+::\+Light}}
+\begin{DoxyCompactList}\small\item\em Represents a light source in a 3D scene. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_mesh}{Eng\+::\+Mesh}}
+\begin{DoxyCompactList}\small\item\em Represents a 3D mesh in a graphics environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_camera}{Eng\+::\+Camera}}
+\begin{DoxyCompactList}\small\item\em Represents a camera in a 3D environment. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_directional_light}{Eng\+::\+Directional\+Light}}
+\begin{DoxyCompactList}\small\item\em Directional \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_point_light}{Eng\+::\+Point\+Light}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_point_light}{Point\+Light} class derived from the \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_spot_light}{Eng\+::\+Spot\+Light}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_spot_light}{Spot\+Light} class derived from the \doxylink{class_eng_1_1_point_light}{Point\+Light} class. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_ovo_reader}{Eng\+::\+Ovo\+Reader}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_ovo_reader}{Ovo\+Reader} class for reading OVO files. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_ov_light}{Eng\+::\+Ov\+Light}}
+\begin{DoxyCompactList}\small\item\em Stripped-\/down redefinition of \doxylink{class_eng_1_1_ov_light}{Ov\+Light} (just for the subtypes). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_ov_object}{Eng\+::\+Ov\+Object}}
+\begin{DoxyCompactList}\small\item\em Stripped-\/down redefinition of \doxylink{class_eng_1_1_ov_object}{Ov\+Object} (just for the chunk IDs). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_ov_mesh}{Eng\+::\+Ov\+Mesh}}
+\begin{DoxyCompactList}\small\item\em Stripped-\/down redefinition of \doxylink{class_eng_1_1_ov_mesh}{Ov\+Mesh} (just for the subtypes). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_shadow}{Eng\+::\+Shadow}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_shadow}{Shadow} class representing a shadow volume associated with a \doxylink{class_eng_1_1_mesh}{Mesh}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_eng_1_1_base}{Eng\+::\+Base}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_eng_1_1_base}{Base} engine main class. This class is a singleton. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespace_eng}{Eng}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{engine_8h_abd75661fe7969e19439052a5f69ba5d1}{GLM\+\_\+\+ENABLE\+\_\+\+EXPERIMENTAL}}
+\item 
+\#define \mbox{\hyperlink{engine_8h_a6e43beaa714b1bf01ce2271440786e38}{LIB\+\_\+\+NAME}}~"{}My Graphics Engine v0.\+1a"{}
+\begin{DoxyCompactList}\small\item\em Library credits. \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{engine_8h_a1418b909446cf0c11d3f26ef91d8e850}{LIB\+\_\+\+VERSION}}~10
+\begin{DoxyCompactList}\small\item\em Library version (divide by 10) \end{DoxyCompactList}\item 
+\#define \mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\+\_\+\+API}}
+\item 
+\#define \mbox{\hyperlink{engine_8h_a00b65957cb070504d8e364031b176737}{GL\+\_\+\+TEXTURE\+\_\+\+MAX\+\_\+\+ANISOTROPY\+\_\+\+EXT}}~0x84\+FE
+\item 
+\#define \mbox{\hyperlink{engine_8h_ad1cf646d8224fdedcce963d095f71c1b}{GL\+\_\+\+MAX\+\_\+\+TEXTURE\+\_\+\+MAX\+\_\+\+ANISOTROPY\+\_\+\+EXT}}~0x84\+FF
+\item 
+\#define \mbox{\hyperlink{engine_8h_a8c33bb342be242cfbdd43923c1abeea6}{DIRECTIONAL\+\_\+\+LIGHT}}
+\item 
+\#define \mbox{\hyperlink{engine_8h_a67c0f98568552ff44b7b0461fb3fdb39}{POINT\+\_\+\+LIGHT}}
+\item 
+\#define \mbox{\hyperlink{engine_8h_a3acee99f6b06f7270f6ccdc0f7628582}{SPOT\+\_\+\+LIGHT}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A simple graphical engine library. 
+
+This file defines the Engine class, a simple graphical engine library that provides functionality for handling scenes, cameras, nodes, keyboard and mouse input, and more.
+
+\begin{DoxyAuthor}{Author}
+Gabriele Franzetti (C) SUPSI \mbox{[}\href{mailto:gabriele.franzetti@student.supsi.ch}{\texttt{ gabriele.\+franzetti@student.\+supsi.\+ch}}\mbox{]} 
+
+Davide Maira (C) SUPSI \mbox{[}\href{mailto:davide.maira@student.supsi.ch}{\texttt{ davide.\+maira@student.\+supsi.\+ch}}\mbox{]} 
+
+Alex Chorny (C) SUPSI \mbox{[}\href{mailto:alex.chorny@student.supsi.ch}{\texttt{ alex.\+chorny@student.\+supsi.\+ch}}\mbox{]} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{engine_8h_a8c33bb342be242cfbdd43923c1abeea6}\index{engine.h@{engine.h}!DIRECTIONAL\_LIGHT@{DIRECTIONAL\_LIGHT}}
+\index{DIRECTIONAL\_LIGHT@{DIRECTIONAL\_LIGHT}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{DIRECTIONAL\_LIGHT}{DIRECTIONAL\_LIGHT}}
+{\footnotesize\ttfamily \label{engine_8h_a8c33bb342be242cfbdd43923c1abeea6} 
+\#define DIRECTIONAL\+\_\+\+LIGHT}
+
+\Hypertarget{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}\index{engine.h@{engine.h}!ENG\_API@{ENG\_API}}
+\index{ENG\_API@{ENG\_API}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{ENG\_API}{ENG\_API}}
+{\footnotesize\ttfamily \label{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996} 
+\#define ENG\+\_\+\+API}
+
+\Hypertarget{engine_8h_ad1cf646d8224fdedcce963d095f71c1b}\index{engine.h@{engine.h}!GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT@{GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT}}
+\index{GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT@{GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT}{GL\_MAX\_TEXTURE\_MAX\_ANISOTROPY\_EXT}}
+{\footnotesize\ttfamily \label{engine_8h_ad1cf646d8224fdedcce963d095f71c1b} 
+\#define GL\+\_\+\+MAX\+\_\+\+TEXTURE\+\_\+\+MAX\+\_\+\+ANISOTROPY\+\_\+\+EXT~0x84\+FF}
+
+\Hypertarget{engine_8h_a00b65957cb070504d8e364031b176737}\index{engine.h@{engine.h}!GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT@{GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT}}
+\index{GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT@{GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT}{GL\_TEXTURE\_MAX\_ANISOTROPY\_EXT}}
+{\footnotesize\ttfamily \label{engine_8h_a00b65957cb070504d8e364031b176737} 
+\#define GL\+\_\+\+TEXTURE\+\_\+\+MAX\+\_\+\+ANISOTROPY\+\_\+\+EXT~0x84\+FE}
+
+\Hypertarget{engine_8h_abd75661fe7969e19439052a5f69ba5d1}\index{engine.h@{engine.h}!GLM\_ENABLE\_EXPERIMENTAL@{GLM\_ENABLE\_EXPERIMENTAL}}
+\index{GLM\_ENABLE\_EXPERIMENTAL@{GLM\_ENABLE\_EXPERIMENTAL}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{GLM\_ENABLE\_EXPERIMENTAL}{GLM\_ENABLE\_EXPERIMENTAL}}
+{\footnotesize\ttfamily \label{engine_8h_abd75661fe7969e19439052a5f69ba5d1} 
+\#define GLM\+\_\+\+ENABLE\+\_\+\+EXPERIMENTAL}
+
+\Hypertarget{engine_8h_a6e43beaa714b1bf01ce2271440786e38}\index{engine.h@{engine.h}!LIB\_NAME@{LIB\_NAME}}
+\index{LIB\_NAME@{LIB\_NAME}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{LIB\_NAME}{LIB\_NAME}}
+{\footnotesize\ttfamily \label{engine_8h_a6e43beaa714b1bf01ce2271440786e38} 
+\#define LIB\+\_\+\+NAME~"{}My Graphics Engine v0.\+1a"{}}
+
+
+
+Library credits. 
+
+\Hypertarget{engine_8h_a1418b909446cf0c11d3f26ef91d8e850}\index{engine.h@{engine.h}!LIB\_VERSION@{LIB\_VERSION}}
+\index{LIB\_VERSION@{LIB\_VERSION}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{LIB\_VERSION}{LIB\_VERSION}}
+{\footnotesize\ttfamily \label{engine_8h_a1418b909446cf0c11d3f26ef91d8e850} 
+\#define LIB\+\_\+\+VERSION~10}
+
+
+
+Library version (divide by 10) 
+
+\Hypertarget{engine_8h_a67c0f98568552ff44b7b0461fb3fdb39}\index{engine.h@{engine.h}!POINT\_LIGHT@{POINT\_LIGHT}}
+\index{POINT\_LIGHT@{POINT\_LIGHT}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{POINT\_LIGHT}{POINT\_LIGHT}}
+{\footnotesize\ttfamily \label{engine_8h_a67c0f98568552ff44b7b0461fb3fdb39} 
+\#define POINT\+\_\+\+LIGHT}
+
+\Hypertarget{engine_8h_a3acee99f6b06f7270f6ccdc0f7628582}\index{engine.h@{engine.h}!SPOT\_LIGHT@{SPOT\_LIGHT}}
+\index{SPOT\_LIGHT@{SPOT\_LIGHT}!engine.h@{engine.h}}
+\doxysubsubsection{\texorpdfstring{SPOT\_LIGHT}{SPOT\_LIGHT}}
+{\footnotesize\ttfamily \label{engine_8h_a3acee99f6b06f7270f6ccdc0f7628582} 
+\#define SPOT\+\_\+\+LIGHT}
+

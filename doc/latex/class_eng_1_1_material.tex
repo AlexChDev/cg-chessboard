@@ -1,0 +1,340 @@
+\doxysection{Eng\+::Material Class Reference}
+\hypertarget{class_eng_1_1_material}{}\label{class_eng_1_1_material}\index{Eng::Material@{Eng::Material}}
+
+
+Represents a material in a 3D graphics environment.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::Material\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_eng_1_1_material}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_material_a753498e57806ccc30104a466b477ee80}{Material}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor for the \doxylink{class_eng_1_1_material}{Material} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_material_a933389b6e82a688ed1a37c3dc56e362e}{Material}} (const std\+::string name, glm\+::vec4 \+\_\+emission, glm\+::vec4 \+\_\+ambient, glm\+::vec4 \+\_\+diffuse, glm\+::vec4 \+\_\+specular, float \+\_\+shininess)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_material}{Material} class with specified properties. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_material_a6504c1c88392d02e242a275058a483ff}{\texorpdfstring{$\sim$}{\string~}\+Material}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_material}{Material} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_ad33979a6bdb3e45016d3de252b403754}{set\+Shininess}} (float shininess)
+\begin{DoxyCompactList}\small\item\em Set the shininess coefficient of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_a4b0619a73a4dd33904bc6e4cac4ae154}{set\+Emission}} (glm\+::vec4 emission)
+\begin{DoxyCompactList}\small\item\em Set the emission color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_a0f9c841a7df0021141c7788080fe86ac}{set\+Ambient}} (glm\+::vec4 ambient)
+\begin{DoxyCompactList}\small\item\em Set the ambient color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_a680514b5cf906963f7aa133b32ef65e7}{set\+Diffuse}} (glm\+::vec4 diffuse)
+\begin{DoxyCompactList}\small\item\em Set the diffuse color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_aded4f6d7be560bbcf7e49e1cb1716471}{set\+Specular}} (glm\+::vec4 specular)
+\begin{DoxyCompactList}\small\item\em Set the specular color of the material. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_material_afa0c6a551d86b02460a8e0af51a92859}{set\+Texture}} (\mbox{\hyperlink{class_eng_1_1_texture}{Eng\+::\+Texture}} \texorpdfstring{$\ast$}{*}texture)
+\begin{DoxyCompactList}\small\item\em Set the texture associated with the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_material_a17e810136be4766642c3ce868398b4d0}{get\+Emission}} ()
+\begin{DoxyCompactList}\small\item\em Get the emission color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_material_ae66bf9a25bc053b1d0e3c445d28a5bbe}{get\+Ambient}} ()
+\begin{DoxyCompactList}\small\item\em Get the ambient color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_material_a143c5d6780ca0e3da73c4e6824b86940}{get\+Diffuse}} ()
+\begin{DoxyCompactList}\small\item\em Get the diffuse color of the material. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_material_a66f393cfce3a7f97c5795efb2e5572c3}{get\+Specular}} ()
+\begin{DoxyCompactList}\small\item\em Get the specular color of the material. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_material_aa80b2f2e67d89a09e2b5f42d08e70ea5}{get\+Shininess}} ()
+\begin{DoxyCompactList}\small\item\em Get the shininess coefficient of the material. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_texture}{Eng\+::\+Texture}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_material_aaa2c2b938e18c1a669c8d4e862c30364}{get\+Texture}} ()
+\begin{DoxyCompactList}\small\item\em Get the texture associated with the material. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_eng_1_1_material_ac6db2e117a7c78c019b882f686822126}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the material. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_material_a650b92d3e95adbef916f29808f934f12}{test}} ()
+\begin{DoxyCompactList}\small\item\em Perform a test operation for the \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a material in a 3D graphics environment. 
+
+Inherits from the \doxylink{class_eng_1_1_object}{Object} class. This class encapsulates material properties such as emission, ambient, diffuse, specular components, and shininess, which are used to determine how the material interacts with light. It also supports texture mapping. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eng_1_1_material_a753498e57806ccc30104a466b477ee80}\index{Eng::Material@{Eng::Material}!Material@{Material}}
+\index{Material@{Material}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{Material()}{Material()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a753498e57806ccc30104a466b477ee80} 
+Eng\+::\+Material\+::\+Material (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Default constructor for the \doxylink{class_eng_1_1_material}{Material} class. 
+
+\Hypertarget{class_eng_1_1_material_a933389b6e82a688ed1a37c3dc56e362e}\index{Eng::Material@{Eng::Material}!Material@{Material}}
+\index{Material@{Material}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{Material()}{Material()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a933389b6e82a688ed1a37c3dc56e362e} 
+Eng\+::\+Material\+::\+Material (\begin{DoxyParamCaption}\item[{const std\+::string}]{name}{, }\item[{glm\+::vec4}]{\+\_\+emission}{, }\item[{glm\+::vec4}]{\+\_\+ambient}{, }\item[{glm\+::vec4}]{\+\_\+diffuse}{, }\item[{glm\+::vec4}]{\+\_\+specular}{, }\item[{float}]{\+\_\+shininess}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{class_eng_1_1_material}{Material} class with specified properties. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & A std\+::string representing the name of the material. \\
+\hline
+{\em \+\_\+emission} & A glm\+::vec4 representing emission color of the material. \\
+\hline
+{\em \+\_\+ambient} & A glm\+::vec4 representing the ambient color of the material. \\
+\hline
+{\em \+\_\+diffuse} & A glm\+::vec4 representing the diffuse color of the material. \\
+\hline
+{\em \+\_\+specular} & A glm\+::vec4 representing the specular color of the material. \\
+\hline
+{\em \+\_\+shininess} & A float representing the shininess of the material. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_a6504c1c88392d02e242a275058a483ff}\index{Eng::Material@{Eng::Material}!````~Material@{\texorpdfstring{$\sim$}{\string~}Material}}
+\index{````~Material@{\texorpdfstring{$\sim$}{\string~}Material}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Material()}{\string~Material()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a6504c1c88392d02e242a275058a483ff} 
+Eng\+::\+Material\+::\texorpdfstring{$\sim$}{\string~}\+Material (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{class_eng_1_1_material}{Material} class. 
+
+Cleans up resources used by the \doxylink{class_eng_1_1_material}{Material} instance. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_material_ae66bf9a25bc053b1d0e3c445d28a5bbe}\index{Eng::Material@{Eng::Material}!getAmbient@{getAmbient}}
+\index{getAmbient@{getAmbient}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getAmbient()}{getAmbient()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_ae66bf9a25bc053b1d0e3c445d28a5bbe} 
+glm\+::vec4 Eng\+::\+Material\+::get\+Ambient (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the ambient color of the material. 
+
+\begin{DoxyReturn}{Returns}
+The ambient color. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_a143c5d6780ca0e3da73c4e6824b86940}\index{Eng::Material@{Eng::Material}!getDiffuse@{getDiffuse}}
+\index{getDiffuse@{getDiffuse}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getDiffuse()}{getDiffuse()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a143c5d6780ca0e3da73c4e6824b86940} 
+glm\+::vec4 Eng\+::\+Material\+::get\+Diffuse (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the diffuse color of the material. 
+
+\begin{DoxyReturn}{Returns}
+The diffuse color. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_a17e810136be4766642c3ce868398b4d0}\index{Eng::Material@{Eng::Material}!getEmission@{getEmission}}
+\index{getEmission@{getEmission}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getEmission()}{getEmission()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a17e810136be4766642c3ce868398b4d0} 
+glm\+::vec4 Eng\+::\+Material\+::get\+Emission (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the emission color of the material. 
+
+\begin{DoxyReturn}{Returns}
+The emission color. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_aa80b2f2e67d89a09e2b5f42d08e70ea5}\index{Eng::Material@{Eng::Material}!getShininess@{getShininess}}
+\index{getShininess@{getShininess}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getShininess()}{getShininess()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_aa80b2f2e67d89a09e2b5f42d08e70ea5} 
+float Eng\+::\+Material\+::get\+Shininess (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the shininess coefficient of the material. 
+
+\begin{DoxyReturn}{Returns}
+The shininess coefficient. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_a66f393cfce3a7f97c5795efb2e5572c3}\index{Eng::Material@{Eng::Material}!getSpecular@{getSpecular}}
+\index{getSpecular@{getSpecular}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getSpecular()}{getSpecular()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a66f393cfce3a7f97c5795efb2e5572c3} 
+glm\+::vec4 Eng\+::\+Material\+::get\+Specular (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the specular color of the material. 
+
+\begin{DoxyReturn}{Returns}
+The specular color. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_aaa2c2b938e18c1a669c8d4e862c30364}\index{Eng::Material@{Eng::Material}!getTexture@{getTexture}}
+\index{getTexture@{getTexture}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{getTexture()}{getTexture()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_aaa2c2b938e18c1a669c8d4e862c30364} 
+\mbox{\hyperlink{class_eng_1_1_texture}{Eng\+::\+Texture}} \texorpdfstring{$\ast$}{*} Eng\+::\+Material\+::get\+Texture (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the texture associated with the material. 
+
+\begin{DoxyReturn}{Returns}
+The texture. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_material_ac6db2e117a7c78c019b882f686822126}\index{Eng::Material@{Eng::Material}!render@{render}}
+\index{render@{render}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_ac6db2e117a7c78c019b882f686822126} 
+virtual bool Eng\+::\+Material\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em trasform} & A glm\+::mat4 representing the trasformation matrix for rendering the material.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}{Eng\+::\+Object}}.
+
+\Hypertarget{class_eng_1_1_material_a0f9c841a7df0021141c7788080fe86ac}\index{Eng::Material@{Eng::Material}!setAmbient@{setAmbient}}
+\index{setAmbient@{setAmbient}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setAmbient()}{setAmbient()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a0f9c841a7df0021141c7788080fe86ac} 
+void Eng\+::\+Material\+::set\+Ambient (\begin{DoxyParamCaption}\item[{glm\+::vec4}]{ambient}{}\end{DoxyParamCaption})}
+
+
+
+Set the ambient color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ambient} & The new ambient color. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_a680514b5cf906963f7aa133b32ef65e7}\index{Eng::Material@{Eng::Material}!setDiffuse@{setDiffuse}}
+\index{setDiffuse@{setDiffuse}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setDiffuse()}{setDiffuse()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a680514b5cf906963f7aa133b32ef65e7} 
+void Eng\+::\+Material\+::set\+Diffuse (\begin{DoxyParamCaption}\item[{glm\+::vec4}]{diffuse}{}\end{DoxyParamCaption})}
+
+
+
+Set the diffuse color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em diffuse} & The new diffuse color. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_a4b0619a73a4dd33904bc6e4cac4ae154}\index{Eng::Material@{Eng::Material}!setEmission@{setEmission}}
+\index{setEmission@{setEmission}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setEmission()}{setEmission()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a4b0619a73a4dd33904bc6e4cac4ae154} 
+void Eng\+::\+Material\+::set\+Emission (\begin{DoxyParamCaption}\item[{glm\+::vec4}]{emission}{}\end{DoxyParamCaption})}
+
+
+
+Set the emission color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em emission} & A glm\+::vec4 representing the emission color to be set. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_ad33979a6bdb3e45016d3de252b403754}\index{Eng::Material@{Eng::Material}!setShininess@{setShininess}}
+\index{setShininess@{setShininess}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setShininess()}{setShininess()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_ad33979a6bdb3e45016d3de252b403754} 
+void Eng\+::\+Material\+::set\+Shininess (\begin{DoxyParamCaption}\item[{float}]{shininess}{}\end{DoxyParamCaption})}
+
+
+
+Set the shininess coefficient of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em shininess} & A float representing the shininess to be set. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_aded4f6d7be560bbcf7e49e1cb1716471}\index{Eng::Material@{Eng::Material}!setSpecular@{setSpecular}}
+\index{setSpecular@{setSpecular}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setSpecular()}{setSpecular()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_aded4f6d7be560bbcf7e49e1cb1716471} 
+void Eng\+::\+Material\+::set\+Specular (\begin{DoxyParamCaption}\item[{glm\+::vec4}]{specular}{}\end{DoxyParamCaption})}
+
+
+
+Set the specular color of the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em specular} & The new specular color. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_afa0c6a551d86b02460a8e0af51a92859}\index{Eng::Material@{Eng::Material}!setTexture@{setTexture}}
+\index{setTexture@{setTexture}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{setTexture()}{setTexture()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_afa0c6a551d86b02460a8e0af51a92859} 
+void Eng\+::\+Material\+::set\+Texture (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_texture}{Eng\+::\+Texture}} \texorpdfstring{$\ast$}{*}}]{texture}{}\end{DoxyParamCaption})}
+
+
+
+Set the texture associated with the material. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & A pointer to the \doxylink{class_eng_1_1_texture}{Texture} object to be associated with this material. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_material_a650b92d3e95adbef916f29808f934f12}\index{Eng::Material@{Eng::Material}!test@{test}}
+\index{test@{test}!Eng::Material@{Eng::Material}}
+\doxysubsubsection{\texorpdfstring{test()}{test()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_material_a650b92d3e95adbef916f29808f934f12} 
+static int Eng\+::\+Material\+::test (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Perform a test operation for the \doxylink{class_eng_1_1_light}{Light} class. 
+
+\begin{DoxyReturn}{Returns}
+An integer indicating the result of the test. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

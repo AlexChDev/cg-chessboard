@@ -1,0 +1,61 @@
+\doxysection{main.\+h}
+\hypertarget{main_8h_source}{}\label{main_8h_source}\index{cg/client/main.h@{cg/client/main.h}}
+\mbox{\hyperlink{main_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{comment}{//\ Library\ header:}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{engine_8h}{engine.h}}"{}}\ }
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00022\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8h_aced4b064f5e76d54e6a49698bf489df8}{determineRowFromSquare}}(\textcolor{keyword}{const}\ std::string\&\ squareName);}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00028\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8h_a9b5532d37a30ae02268fd3338d9ca036}{determineColumnFromSquare}}(\textcolor{keyword}{const}\ std::string\&\ squareName);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a4c91df416e0d66e5042be059d452a730}{loadBoardSquares}}();}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00039\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8h_a0bfa4f4d97a8cddab177ea09ce595e1d}{determineRowFromPiece}}(\textcolor{keyword}{const}\ std::string\&\ pieceName);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00045\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{main_8h_af4f5ff69b6969e51d7530f7dbdd3cc55}{determineColumnFromPiece}}(\textcolor{keyword}{const}\ std::string\&\ pieceName);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00050\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_af7d54fcc49603b503643e1f25122f2fb}{loadChessPieces}}();}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00057\ std::vector<int>\ \mbox{\hyperlink{main_8h_ab35a5ed78b74f65b398fca6ebe5cb91a}{getPawnsDataFromId}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00064\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a0d735056d121f9f143611df52cdcc098}{getPickedObject}}(\mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ n,\ \textcolor{keywordtype}{bool}\ mousePressed);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00070\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a977bbb0eff2893b20fb72523dd7c3385}{makeObjectBlink}}(\mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ obj);}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00076\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a17ba1f023464e5900f74c3ea25ba847a}{updateBlinking}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00082\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a490afaed687341d5d0a4d6f88e174574}{blinkLight}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00088\ std::string\ \mbox{\hyperlink{main_8h_a11c9ebd6c61919361f74a10863c83f4a}{getSeparator}}();}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00095\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_af942459fff2c36542e80e2caf5b3118f}{handleWindowResize}}(\textcolor{keywordtype}{int},\ \textcolor{keywordtype}{int});}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00101\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_ae65c58da9004dab19acf5351515ecc02}{updateFPS}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00106\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a98b6108d51860c7bb7fd19202551aadc}{loadCameras}}();}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00112\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_adad4addcdf386897fe250a09c2bd4cc0}{rotateCamera}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00118\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a106fe933583fe89fdee2ef656f7cf6aa}{moveLight}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00124\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a4fd6b095b44ab5e10d56ff5db1e98237}{orbitRotateCamera}}(\textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00130\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_af2c43e17abac3e98da236035b96d3361}{printPosition}}(\textcolor{keyword}{const}\ glm::vec3\&\ v);\ }
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00138\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_ac83cd8167196272436d156f148654095}{specialCallback}}(\textcolor{keywordtype}{int}\ key,\ \textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y);}
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00143\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a0e1e7804a53f6d62efc72c9bdbec8571}{undo}}();\ }
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00148\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_a93c48d6ed036e1a381be53ac67643284}{redo}}();\ }
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00156\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_aabe40237e86373b52cf2a259f7c8ce89}{keyboardCallback}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ key,\ \textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y);}
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00163\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{main_8h_affd62fa776a4c348f499ce73ecf397c3}{init}}(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
+
+\end{DoxyCode}

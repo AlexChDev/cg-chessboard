@@ -1,0 +1,27 @@
+\doxysection{spot\+Light.\+h}
+\hypertarget{spot_light_8h_source}{}\label{spot_light_8h_source}\index{cg/engine/spotLight.h@{cg/engine/spotLight.h}}
+\mbox{\hyperlink{spot_light_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#ifndef\ SPOT\_LIGHT}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ SPOT\_LIGHT}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_spot_light_ab8523e93a87510067c70316e73a95177}{SpotLight}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_point_light}{Eng::PointLight}}}
+\DoxyCodeLine{00020\ \{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00033\ \ \ \ \ \mbox{\hyperlink{class_spot_light_ab8523e93a87510067c70316e73a95177}{SpotLight}}(\textcolor{keyword}{const}\ std::string\ name,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ lightNumber,\ \textcolor{keyword}{const}\ glm::vec4\ ambient,}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ glm::vec4\ diffuse,\ \textcolor{keyword}{const}\ glm::vec4\ specular,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ cutOff,\ \textcolor{keyword}{const}\ glm::vec3\ direction);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00039\ \ \ \ \ \mbox{\hyperlink{class_spot_light_aa16b741d73aa198c203ce40a066a115c}{\string~SpotLight}}()\ \{\};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_spot_light_a5c567d7787b22c696237e831a743147f}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00054\ \ \ \ \ glm::vec3\ direction;}
+\DoxyCodeLine{00055\ \};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

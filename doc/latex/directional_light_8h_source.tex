@@ -1,0 +1,31 @@
+\doxysection{directional\+Light.\+h}
+\hypertarget{directional_light_8h_source}{}\label{directional_light_8h_source}\index{cg/engine/directionalLight.h@{cg/engine/directionalLight.h}}
+\mbox{\hyperlink{directional_light_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00017\ \ \textcolor{comment}{//\ DirectionalLight\ CLASS\ //}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ DIRECTIONAL\_LIGHT}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ DIRECTIONAL\_LIGHT}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_directional_light_a1357704fef156f1a2dd5e61b1979bf68}{DirectionalLight}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_light}{Eng::Light}}\ \{}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00041\ \ \ \ \ \mbox{\hyperlink{class_directional_light_a1357704fef156f1a2dd5e61b1979bf68}{DirectionalLight}}(\textcolor{keyword}{const}\ std::string\ name,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ lightNumber,\ \textcolor{keyword}{const}\ glm::vec4\ ambient,\ \textcolor{keyword}{const}\ glm::vec4\ diffuse,\ \textcolor{keyword}{const}\ glm::vec4\ specular);}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{class_directional_light_ac4aca6c806e752c65ffea9b2f237b245}{\string~DirectionalLight}}()\ \{\};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_directional_light_ab445d00e69d1670268277e8618a1a841}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_directional_light_aa266558d1e22c05c684bd7cc04e17cbb}{setTransform}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00066\ \};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ }
+
+\end{DoxyCode}

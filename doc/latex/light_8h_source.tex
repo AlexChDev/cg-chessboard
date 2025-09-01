@@ -1,0 +1,64 @@
+\doxysection{light.\+h}
+\hypertarget{light_8h_source}{}\label{light_8h_source}\index{cg/engine/light.h@{cg/engine/light.h}}
+\mbox{\hyperlink{light_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00013\ \ \textcolor{comment}{//\ LIGHT\ CLASS\ //}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_light_a32249e4288af2ff645eb625abc986b64}{Light}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}\ \{}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00032\ \ \ \ \mbox{\hyperlink{class_light_a32249e4288af2ff645eb625abc986b64}{Light}}(\textcolor{keyword}{const}\ std::string\ name,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ lightNumber,\ \textcolor{keyword}{const}\ glm::vec4\ ambient,\ \textcolor{keyword}{const}\ glm::vec4\ diffuse,\ \textcolor{keyword}{const}\ glm::vec4\ specular);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00039\ \ \ \ \mbox{\hyperlink{class_light_ad0e59fad13bb6cfadc25b2c477e9ddc7}{\string~Light}}();}
+\DoxyCodeLine{00040\ \ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{public}:\ }
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00048\ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a7f659b7e2d8e59ea62ca3023dc7a0e30}{getLightNumber}}();}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00053\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_aa0cc18ee7ed2722617d1973459b53ca7}{setPosition}}();}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00060\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a589aeaae4691f87565b3377808194c18}{setPosition}}(glm::vec4\ pos);}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00067\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_light_a1adb137688bc9a8f6a0ef25ad326ae53}{getPosition}}();}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00074\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_aa9de75c23f9f063a546340b422a5fa1e}{getConstantAttenuation}}();}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00081\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a7435f2024c32532f44c3e9979e4071d3}{getLinearAttenuation}}();}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00088\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_light_a624db659ae6ee57e4ac28ae8292a847d}{getQuadraticAttenuation}}();}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00095\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a5caf909aed80098a62f1c770630972a8}{setConstantAttenuation}}(\textcolor{keywordtype}{float}\ constantAttenuation);}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00102\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_ab9647c2eaaa8a4d84a39dbb8d4958f4d}{setLinearAttenuation}}(\textcolor{keywordtype}{float}\ linearAttenuation);}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00109\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_a6353db1df57f494232e7c04f65228b65}{setQuadraticAttenuation}}(\textcolor{keywordtype}{float}\ quadraticAttenuation);}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00116\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_aef588141d6c5185b4ce25cf58669ed2b}{setIntensity}}(\textcolor{keywordtype}{float}\ intensity);}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00123\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a01a7393aa7e65770931e226a844d406b}{getNextLightNumber}}();}
+\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00134\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_light_af3e8009e6b15b506bc2b2c21c91084cf}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00141\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_light_ad19d60d490c1aae195a263ea1fbed577}{setTransform}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00147\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_light_a83d6a0f0f6cca59c236b89d694aa8bbb}{test}}();}
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00150\ \textcolor{keyword}{private}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00152\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ nextNumber;\ \ }
+\DoxyCodeLine{00153\ \ \ \ \textcolor{keywordtype}{int}\ lightNumber;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00154\ \ \ \ glm::vec4\ ambient;\ \ \ \ \ \ }
+\DoxyCodeLine{00155\ \ \ \ glm::vec4\ diffuse;\ \ \ \ \ \ }
+\DoxyCodeLine{00156\ \ \ \ glm::vec4\ specular;\ \ \ \ \ }
+\DoxyCodeLine{00157\ \ \ \ glm::vec4\ position\{\ 0.0f,\ 0.0f,\ 0.0f,\ 1.0f\ \};\ \ }
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00159\ \ \ \ \textcolor{keywordtype}{float}\ constantAttenuation\ =\ 1.0f;\ \ \ }
+\DoxyCodeLine{00160\ \ \ \ \textcolor{keywordtype}{float}\ linearAttenuation\ =\ 0.0f;\ \ \ \ \ }
+\DoxyCodeLine{00161\ \ \ \ \textcolor{keywordtype}{float}\ quadraticAttenuation\ =\ 0.0f;\ \ }
+\DoxyCodeLine{00162\ \ \ \ \textcolor{keywordtype}{float}\ intensity\ =\ 7.0f;\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00163\ \};\ }
+
+\end{DoxyCode}

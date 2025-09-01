@@ -1,0 +1,41 @@
+\doxysection{mesh.\+h}
+\hypertarget{mesh_8h_source}{}\label{mesh_8h_source}\index{cg/engine/mesh.h@{cg/engine/mesh.h}}
+\mbox{\hyperlink{mesh_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once\ }}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00012\ \ \textcolor{comment}{//\ MESH\ CLASS\ //}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_mesh_a8713d01e895478c4e1f41e61c55f01cc}{Mesh}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}\ \{}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{public}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00026\ \ \ \ \mbox{\hyperlink{class_mesh_a8713d01e895478c4e1f41e61c55f01cc}{Mesh}}(std::string\ name,\ \mbox{\hyperlink{class_eng_1_1_material}{Eng::Material}}\ material);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00033\ \ \ \ \mbox{\hyperlink{class_mesh_a5efe4da1a4c0971cfb037bd70304c303}{\string~Mesh}}();}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00042\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_mesh_a3aaf7561254214e0a3dce91bcd715a80}{addVertex}}(\mbox{\hyperlink{class_eng_1_1_vertex}{Eng::Vertex}}*\ v,\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_mesh_a93d7754c2402cba26e522f2be3c0d66c}{lod}});}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00051\ \ \ \ std::vector<Eng::Vertex*>\ \mbox{\hyperlink{class_mesh_a8bf90e773f1ec3e45fb905404f9bc313}{getVertices}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_mesh_a93d7754c2402cba26e522f2be3c0d66c}{lod}});}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00061\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_mesh_afbc18b96214df0a9df501a59be6e3887}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00067\ \ \ \ \mbox{\hyperlink{class_eng_1_1_material}{Eng::Material}}*\ \mbox{\hyperlink{class_mesh_aa2b2c79ee4f1db04f0b97844eec1038f}{getMaterial}}();}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00075\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_mesh_a9d5a608537bc3867d28ba3b6b1dff312}{getColorBasedOnId}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00080\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_mesh_aeaa4ded8079b40ff0cc61ff282a21018}{test}}();}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{protected}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00088\ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_mesh_a93d7754c2402cba26e522f2be3c0d66c}{lod}}\ =\ 0;}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00091\ \textcolor{keyword}{private}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00093\ }
+\DoxyCodeLine{00096\ \ \ \ \mbox{\hyperlink{class_eng_1_1_material}{Eng::Material}}\ material;}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00101\ \ \ \ std::vector<std::vector<Eng::Vertex*>>\ vertices;}
+\DoxyCodeLine{00102\ \};}
+
+\end{DoxyCode}

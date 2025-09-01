@@ -1,0 +1,35 @@
+\doxysection{object.\+h}
+\hypertarget{object_8h_source}{}\label{object_8h_source}\index{cg/engine/object.h@{cg/engine/object.h}}
+\mbox{\hyperlink{object_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00017\ \textcolor{comment}{//\ OBJECT\ CLASS\ //}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_object}{Object}}\ \{}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00028\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_object_aef73d4aae8379ab0accf5f9077f1b9ff}{idCounter}};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00035\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_object_a18bd04a6f1024040a6477fe8517095e6}{getId}}();}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00041\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_object_ada156b53e7362783f31205616fc8efd9}{setId}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00048\ \ \ \ std::string\ \mbox{\hyperlink{class_object_ae2e7f745c015b67a580c735609cba5b8}{getName}}();}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00055\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_object_ae30fea75683c2d149b6b6d17c09ecd0c}{setName}}(std::string\ name);}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00066\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_object_ae8edb2f43b06c406ca360fd625f7abaf}{render}}(glm::mat4\ transform)\ =\ 0;}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_object_a3a5b3a4ae646a3cb2d9090deb36f5e44}{getNextId}}();}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00076\ \textcolor{keyword}{private}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00078\ \ \ \ }
+\DoxyCodeLine{00082\ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ 0;}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00087\ \ \ \ std::string\ name;}
+\DoxyCodeLine{00088\ \};}
+
+\end{DoxyCode}

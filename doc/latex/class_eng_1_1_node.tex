@@ -1,0 +1,393 @@
+\doxysection{Eng\+::Node Class Reference}
+\hypertarget{class_eng_1_1_node}{}\label{class_eng_1_1_node}\index{Eng::Node@{Eng::Node}}
+
+
+Represents a node in a scene graph for a 3D graphics environment.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::Node\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=10.000000cm]{class_eng_1_1_node}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}{Node}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}{\texorpdfstring{$\sim$}{\string~}\+Node}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}{get\+Transform}} () const
+\begin{DoxyCompactList}\small\item\em Get the transformation matrix of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89}{set\+Transform}} (glm\+::mat4 transform)
+\begin{DoxyCompactList}\small\item\em Sets the local transformation matrix of this node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}{get\+Final\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Get the final transformation matrix of the node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}{get\+Child\+At}} (int index)
+\begin{DoxyCompactList}\small\item\em Get the child node at a specific index. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}{get\+World\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Get the world position of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}{set\+World\+Position}} (glm\+::vec3 position)
+\begin{DoxyCompactList}\small\item\em Set the world position of the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}{add\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Add a child node to the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}{remove\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Remove a child node from the node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}{get\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the vector of child nodes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}{set\+Children}} (std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ children)
+\begin{DoxyCompactList}\small\item\em Set the vector of child nodes. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}{get\+Number\+Of\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}{get\+Parent}} ()
+\begin{DoxyCompactList}\small\item\em Get the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}{set\+Parent}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}parent)
+\begin{DoxyCompactList}\small\item\em Set the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}{set\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Set the scale factor of the node. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}{get\+Scale}} () const
+\begin{DoxyCompactList}\small\item\em Get the scale factor of the node. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a node in a scene graph for a 3D graphics environment. 
+
+Inherits from \doxylink{class_eng_1_1_object}{Object}. This class is a fundamental part of the scene graph, representing a node that can have child nodes and a parent node. It handles operations such as rendering, hierarchy management, transformation, and spatial queries.
+
+\begin{DoxyAuthor}{Author}
+Gabriele Franzetti (C) SUPSI \mbox{[}\href{mailto:gabriele.franzetti@student.supsi.ch}{\texttt{ gabriele.\+franzetti@student.\+supsi.\+ch}}\mbox{]} 
+
+Davide Maira (C) SUPSI \mbox{[}\href{mailto:davide.maira@student.supsi.ch}{\texttt{ davide.\+maira@student.\+supsi.\+ch}}\mbox{]} 
+
+Alex Chorny (C) SUPSI \mbox{[}\href{mailto:alex.chorny@student.supsi.ch}{\texttt{ alex.\+chorny@student.\+supsi.\+ch}}\mbox{]} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}\index{Eng::Node@{Eng::Node}!Node@{Node}}
+\index{Node@{Node}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{Node()}{Node()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247} 
+Eng\+::\+Node\+::\+Node (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{class_eng_1_1_node}{Node} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the node. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}\index{Eng::Node@{Eng::Node}!````~Node@{\texorpdfstring{$\sim$}{\string~}Node}}
+\index{````~Node@{\texorpdfstring{$\sim$}{\string~}Node}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Node()}{\string~Node()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368} 
+Eng\+::\+Node\+::\texorpdfstring{$\sim$}{\string~}\+Node (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{class_eng_1_1_node}{Node} class. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}\index{Eng::Node@{Eng::Node}!addChild@{addChild}}
+\index{addChild@{addChild}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{addChild()}{addChild()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249} 
+bool Eng\+::\+Node\+::add\+Child (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}}]{child}{}\end{DoxyParamCaption})}
+
+
+
+Add a child node to the node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em child} & A pointer to the \doxylink{class_eng_1_1_node}{Node} to add as a child.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of adding the child. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}\index{Eng::Node@{Eng::Node}!getChildAt@{getChildAt}}
+\index{getChildAt@{getChildAt}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getChildAt()}{getChildAt()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29} 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} Eng\+::\+Node\+::get\+Child\+At (\begin{DoxyParamCaption}\item[{int}]{index}{}\end{DoxyParamCaption})}
+
+
+
+Get the child node at a specific index. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & The index of the child node to retrieve.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the N-\/th child \doxylink{class_eng_1_1_node}{Node}, nullptr if the index is out of range.. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}\index{Eng::Node@{Eng::Node}!getChildren@{getChildren}}
+\index{getChildren@{getChildren}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getChildren()}{getChildren()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36} 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ Eng\+::\+Node\+::get\+Children (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the vector of child nodes. 
+
+\begin{DoxyReturn}{Returns}
+The vector of child nodes. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}\index{Eng::Node@{Eng::Node}!getFinalMatrix@{getFinalMatrix}}
+\index{getFinalMatrix@{getFinalMatrix}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getFinalMatrix()}{getFinalMatrix()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef} 
+glm\+::mat4 Eng\+::\+Node\+::get\+Final\+Matrix (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the final transformation matrix of the node. 
+
+\begin{DoxyReturn}{Returns}
+A glm\+::mat4 representing the final transformation matrix. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}\index{Eng::Node@{Eng::Node}!getNumberOfChildren@{getNumberOfChildren}}
+\index{getNumberOfChildren@{getNumberOfChildren}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getNumberOfChildren()}{getNumberOfChildren()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16} 
+unsigned int Eng\+::\+Node\+::get\+Number\+Of\+Children (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the number of child nodes. 
+
+\begin{DoxyReturn}{Returns}
+The number of child nodes. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}\index{Eng::Node@{Eng::Node}!getParent@{getParent}}
+\index{getParent@{getParent}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getParent()}{getParent()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8} 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} Eng\+::\+Node\+::get\+Parent (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the parent node. 
+
+\begin{DoxyReturn}{Returns}
+The parent node. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}\index{Eng::Node@{Eng::Node}!getScale@{getScale}}
+\index{getScale@{getScale}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getScale()}{getScale()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e} 
+float Eng\+::\+Node\+::get\+Scale (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the scale factor of the node. 
+
+\begin{DoxyReturn}{Returns}
+The scale factor. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}\index{Eng::Node@{Eng::Node}!getTransform@{getTransform}}
+\index{getTransform@{getTransform}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getTransform()}{getTransform()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846} 
+glm\+::mat4 Eng\+::\+Node\+::get\+Transform (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the transformation matrix of the node. 
+
+\begin{DoxyReturn}{Returns}
+A glm\+::mat4 representing the local transformation. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}\index{Eng::Node@{Eng::Node}!getWorldPosition@{getWorldPosition}}
+\index{getWorldPosition@{getWorldPosition}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{getWorldPosition()}{getWorldPosition()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c} 
+glm\+::vec3 Eng\+::\+Node\+::get\+World\+Position (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Get the world position of the node. 
+
+\begin{DoxyReturn}{Returns}
+A glm\+::vec3 representing the world position. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}\index{Eng::Node@{Eng::Node}!removeChild@{removeChild}}
+\index{removeChild@{removeChild}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{removeChild()}{removeChild()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144} 
+bool Eng\+::\+Node\+::remove\+Child (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}}]{child}{}\end{DoxyParamCaption})}
+
+
+
+Remove a child node from the node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em child} & The child node to remove.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of removing the child. 
+\end{DoxyReturn}
+\Hypertarget{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}\index{Eng::Node@{Eng::Node}!render@{render}}
+\index{render@{render}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82} 
+virtual bool Eng\+::\+Node\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix for rendering the object.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}{Eng\+::\+Object}}.
+
+
+
+Reimplemented in \mbox{\hyperlink{class_directional_light_ab445d00e69d1670268277e8618a1a841}{Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_directional_light_a040c73e54570bf6de3fda9e3f0c06b34}{Eng\+::\+Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_light_a3c84978b11814ded24de40d50ffd9038}{Eng\+::\+Light}}, \mbox{\hyperlink{class_eng_1_1_mesh_aab95b72e5ba45f9a03af9125bf3dcc64}{Eng\+::\+Mesh}}, \mbox{\hyperlink{class_eng_1_1_point_light_abe47022687bb361628e46ee8f676186b}{Eng\+::\+Point\+Light}}, \mbox{\hyperlink{class_eng_1_1_shadow_a1fd461cf9232e90da68d51753901970a}{Eng\+::\+Shadow}}, \mbox{\hyperlink{class_eng_1_1_spot_light_a22bba9a3946223261f4be56009a3ecc1}{Eng\+::\+Spot\+Light}}, \mbox{\hyperlink{class_light_af3e8009e6b15b506bc2b2c21c91084cf}{Light}}, \mbox{\hyperlink{class_mesh_afbc18b96214df0a9df501a59be6e3887}{Mesh}}, \mbox{\hyperlink{class_point_light_ac7642b75977211751551c8314aa57e65}{Point\+Light}}, \mbox{\hyperlink{class_shadow_af95799d950e8b6cffe5c4fea4b6c25a9}{Shadow}}, and \mbox{\hyperlink{class_spot_light_a5c567d7787b22c696237e831a743147f}{Spot\+Light}}.
+
+\Hypertarget{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}\index{Eng::Node@{Eng::Node}!setChildren@{setChildren}}
+\index{setChildren@{setChildren}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{setChildren()}{setChildren()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a} 
+void Eng\+::\+Node\+::set\+Children (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$}]{children}{}\end{DoxyParamCaption})}
+
+
+
+Set the vector of child nodes. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em children} & The new vector of child nodes. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}\index{Eng::Node@{Eng::Node}!setParent@{setParent}}
+\index{setParent@{setParent}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{setParent()}{setParent()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104} 
+void Eng\+::\+Node\+::set\+Parent (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}}]{parent}{}\end{DoxyParamCaption})}
+
+
+
+Set the parent node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em parent} & The new parent node. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}\index{Eng::Node@{Eng::Node}!setScale@{setScale}}
+\index{setScale@{setScale}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{setScale()}{setScale()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c} 
+void Eng\+::\+Node\+::set\+Scale (\begin{DoxyParamCaption}\item[{float}]{scale}{}\end{DoxyParamCaption})}
+
+
+
+Set the scale factor of the node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em scale} & The new scale factor. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89}\index{Eng::Node@{Eng::Node}!setTransform@{setTransform}}
+\index{setTransform@{setTransform}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{setTransform()}{setTransform()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89} 
+virtual void Eng\+::\+Node\+::set\+Transform (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Sets the local transformation matrix of this node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & A glm\+::mat4 representing the new local transformation. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented in \mbox{\hyperlink{class_directional_light_aa266558d1e22c05c684bd7cc04e17cbb}{Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_directional_light_a0d068557e635901080b899c4c76b9df8}{Eng\+::\+Directional\+Light}}, \mbox{\hyperlink{class_eng_1_1_light_aca04cabe881d4f697de5ebe40761cdf6}{Eng\+::\+Light}}, and \mbox{\hyperlink{class_light_ad19d60d490c1aae195a263ea1fbed577}{Light}}.
+
+\Hypertarget{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}\index{Eng::Node@{Eng::Node}!setWorldPosition@{setWorldPosition}}
+\index{setWorldPosition@{setWorldPosition}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{setWorldPosition()}{setWorldPosition()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5} 
+virtual void Eng\+::\+Node\+::set\+World\+Position (\begin{DoxyParamCaption}\item[{glm\+::vec3}]{position}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Set the world position of the node. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & A glm\+::vec3 representing the new world position. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}\index{Eng::Node@{Eng::Node}!test@{test}}
+\index{test@{test}!Eng::Node@{Eng::Node}}
+\doxysubsubsection{\texorpdfstring{test()}{test()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab} 
+static int Eng\+::\+Node\+::test (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Test method for the \doxylink{class_eng_1_1_node}{Node} class. 
+
+\begin{DoxyReturn}{Returns}
+An integer indicating the result of the test. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

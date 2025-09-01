@@ -1,0 +1,203 @@
+\doxysection{Eng\+::Spot\+Light Class Reference}
+\hypertarget{class_eng_1_1_spot_light}{}\label{class_eng_1_1_spot_light}\index{Eng::SpotLight@{Eng::SpotLight}}
+
+
+\doxylink{class_eng_1_1_spot_light}{Spot\+Light} class derived from the \doxylink{class_eng_1_1_point_light}{Point\+Light} class.  
+
+
+
+
+{\ttfamily \#include $<$engine.\+h$>$}
+
+Inheritance diagram for Eng\+::Spot\+Light\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=5.000000cm]{class_eng_1_1_spot_light}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_spot_light_a392ddefe581191ed7891447cd62cd133}{Spot\+Light}} (const std\+::string name, const int light\+Number, const glm\+::vec4 ambient, const glm\+::vec4 diffuse, const glm\+::vec4 specular, const float cut\+Off, const glm\+::vec3 direction)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_eng_1_1_spot_light}{Spot\+Light}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_spot_light_a70f708c7046c85a305131ad7cf326bc6}{\texorpdfstring{$\sim$}{\string~}\+Spot\+Light}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for \doxylink{class_eng_1_1_spot_light}{Spot\+Light}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_spot_light_a22bba9a3946223261f4be56009a3ecc1}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the spot light. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_point_light}{Eng\+::\+Point\+Light}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_point_light_ae13deb3acd7d7eceeed4223f1b33ba00}{Point\+Light}} (const std\+::string name, const int light\+Number, const glm\+::vec4 ambient, const glm\+::vec4 diffuse, const glm\+::vec4 specular, const float cut\+Off=180.\+0f)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_eng_1_1_point_light}{Point\+Light}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_point_light_adaa6352be3bcb7d85095587c3e352cf5}{\texorpdfstring{$\sim$}{\string~}\+Point\+Light}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for \doxylink{class_eng_1_1_point_light}{Point\+Light}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_light}{Eng\+::\+Light}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_light_aa0d7aec49d307598387ecd8146104405}{Light}} (const std\+::string name, const int light\+Number, const glm\+::vec4 ambient, const glm\+::vec4 diffuse, const glm\+::vec4 specular)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_light_a8e1027147ce98c05a31ebd2aa3dbd020}{\texorpdfstring{$\sim$}{\string~}\+Light}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_eng_1_1_light_a12bed68dc6485252d810260d65cf31be}{get\+Light\+Number}} ()
+\begin{DoxyCompactList}\small\item\em Get the light number associated with the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_a0f47ad9a0d31bdafc436070d4e015fa5}{set\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Set the position of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_ac58eaae7fc55f8a82f22e0c41cccde73}{set\+Position}} (glm\+::vec4 pos)
+\begin{DoxyCompactList}\small\item\em Set the position of the light. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_eng_1_1_light_acda94c53006dc43e88e451ce13e69f67}{get\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Get the position of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_light_a3ca23b1e8db7fc4cc4c1cbdc0d50ab1b}{get\+Constant\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the constant attenuation coefficient of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_light_a39dc7e15068634e4d4fbc7ad3746a6d3}{get\+Linear\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the linear attenuation coefficient of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_light_a456135afe28b47c6dec727fda82a360f}{get\+Quadratic\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the quadratic attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_a58082a85f963c689f2ef37c8b38895d0}{set\+Constant\+Attenuation}} (float constant\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the constant attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_a161b52c403b655d29cf0cf1d4015b024}{set\+Linear\+Attenuation}} (float linear\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the linear attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_aa3bca811ddab22ab7cba7604f2079447}{set\+Quadratic\+Attenuation}} (float quadratic\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the quadratic attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_light_a052c91d02d7c72b3dc6705d69b7d9c94}{set\+Intensity}} (float intensity)
+\begin{DoxyCompactList}\small\item\em Set the intensity of the light. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_light_aca04cabe881d4f697de5ebe40761cdf6}{set\+Transform}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Set the transformation matrix for the light. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}{Node}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}{\texorpdfstring{$\sim$}{\string~}\+Node}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}{get\+Transform}} () const
+\begin{DoxyCompactList}\small\item\em Get the transformation matrix of the node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}{get\+Final\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Get the final transformation matrix of the node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}{get\+Child\+At}} (int index)
+\begin{DoxyCompactList}\small\item\em Get the child node at a specific index. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}{get\+World\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Get the world position of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}{set\+World\+Position}} (glm\+::vec3 position)
+\begin{DoxyCompactList}\small\item\em Set the world position of the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}{add\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Add a child node to the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}{remove\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Remove a child node from the node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}{get\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the vector of child nodes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}{set\+Children}} (std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ children)
+\begin{DoxyCompactList}\small\item\em Set the vector of child nodes. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}{get\+Number\+Of\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}{get\+Parent}} ()
+\begin{DoxyCompactList}\small\item\em Get the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}{set\+Parent}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}parent)
+\begin{DoxyCompactList}\small\item\em Set the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}{set\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Set the scale factor of the node. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}{get\+Scale}} () const
+\begin{DoxyCompactList}\small\item\em Get the scale factor of the node. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_light}{Eng\+::\+Light}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_light_a1f7f48a39d6714073ec61387c29e2dd0}{get\+Next\+Light\+Number}} ()
+\begin{DoxyCompactList}\small\item\em Get the next available light number. \end{DoxyCompactList}\item 
+static int \mbox{\hyperlink{class_eng_1_1_light_a148faeda9fa0de386cfadde01e6265f6}{test}} ()
+\begin{DoxyCompactList}\small\item\em Perform a test operation for the \doxylink{class_eng_1_1_light}{Light} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{class_eng_1_1_spot_light}{Spot\+Light} class derived from the \doxylink{class_eng_1_1_point_light}{Point\+Light} class. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_eng_1_1_spot_light_a392ddefe581191ed7891447cd62cd133}\index{Eng::SpotLight@{Eng::SpotLight}!SpotLight@{SpotLight}}
+\index{SpotLight@{SpotLight}!Eng::SpotLight@{Eng::SpotLight}}
+\doxysubsubsection{\texorpdfstring{SpotLight()}{SpotLight()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_spot_light_a392ddefe581191ed7891447cd62cd133} 
+Eng\+::\+Spot\+Light\+::\+Spot\+Light (\begin{DoxyParamCaption}\item[{const std\+::string}]{name}{, }\item[{const int}]{light\+Number}{, }\item[{const glm\+::vec4}]{ambient}{, }\item[{const glm\+::vec4}]{diffuse}{, }\item[{const glm\+::vec4}]{specular}{, }\item[{const float}]{cut\+Off}{, }\item[{const glm\+::vec3}]{direction}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_eng_1_1_spot_light}{Spot\+Light}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the spot light. \\
+\hline
+{\em light\+Number} & The light number associated with the spot light. \\
+\hline
+{\em ambient} & The ambient color of the spot light. \\
+\hline
+{\em diffuse} & The diffuse color of the spot light. \\
+\hline
+{\em specular} & The specular color of the spot light. \\
+\hline
+{\em cut\+Off} & The cut-\/off angle for the spot light. \\
+\hline
+{\em direction} & The direction of the spot light. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_eng_1_1_spot_light_a70f708c7046c85a305131ad7cf326bc6}\index{Eng::SpotLight@{Eng::SpotLight}!````~SpotLight@{\texorpdfstring{$\sim$}{\string~}SpotLight}}
+\index{````~SpotLight@{\texorpdfstring{$\sim$}{\string~}SpotLight}!Eng::SpotLight@{Eng::SpotLight}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}SpotLight()}{\string~SpotLight()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_spot_light_a70f708c7046c85a305131ad7cf326bc6} 
+Eng\+::\+Spot\+Light\+::\texorpdfstring{$\sim$}{\string~}\+Spot\+Light (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Destructor for \doxylink{class_eng_1_1_spot_light}{Spot\+Light}. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_eng_1_1_spot_light_a22bba9a3946223261f4be56009a3ecc1}\index{Eng::SpotLight@{Eng::SpotLight}!render@{render}}
+\index{render@{render}!Eng::SpotLight@{Eng::SpotLight}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_eng_1_1_spot_light_a22bba9a3946223261f4be56009a3ecc1} 
+bool Eng\+::\+Spot\+Light\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the spot light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix for rendering the spot light. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{class_eng_1_1_point_light_abe47022687bb361628e46ee8f676186b}{Eng\+::\+Point\+Light}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{engine_8h}{engine.\+h}}\end{DoxyCompactItemize}

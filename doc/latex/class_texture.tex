@@ -1,0 +1,223 @@
+\doxysection{Texture Class Reference}
+\hypertarget{class_texture}{}\label{class_texture}\index{Texture@{Texture}}
+
+
+\doxylink{class_texture}{Texture} class, extends \doxylink{class_object}{Object}.  
+
+
+
+
+{\ttfamily \#include $<$texture.\+h$>$}
+
+Inheritance diagram for Texture\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_texture}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5}{Texture}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_texture}{Texture}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_texture_a09c4bcb7462f64c1d20fa69dba3cee8a}{\texorpdfstring{$\sim$}{\string~}\+Texture}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for \doxylink{class_texture}{Texture}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_texture_aa7c11bd1de04316ca1bff30f2ea9795e}{load\+From\+File}} (const std\+::string \&file\+Path)
+\begin{DoxyCompactList}\small\item\em Load texture from a file. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_texture_aa3e1c397d9a3162cb789b33977fb9f64}{set\+Texture\+Settings}} (int width, int height)
+\begin{DoxyCompactList}\small\item\em Set texture settings (hypothetical example). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_texture_a6d0f8f5ac4889c9bee8c7493f7a98cbb}{set\+Texture\+Id}} (std\+::string texture\+Id)
+\begin{DoxyCompactList}\small\item\em Set texture ID. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_texture_a388ece5971e2b374b29c7aa384276ae7}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the texture. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_texture_a91a6fd3355bc870194851514194daaab}{get\+Width}} ()
+\begin{DoxyCompactList}\small\item\em Get the width of the texture. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_texture_a80e143905655b173df5994300088ce35}{get\+Height}} ()
+\begin{DoxyCompactList}\small\item\em Get the height of the texture. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_texture_a047fe1eef09a76b18a33f4647c80abfb}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the texture. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{class_texture}{Texture} class, extends \doxylink{class_object}{Object}. 
+
+\doxylink{class_texture}{Texture} class definition.
+
+This file contains the declaration of the \doxylink{class_texture}{Texture} class, which is a derived class from the \doxylink{class_object}{Object} class. It represents a texture with functionalities to load from a file, set texture settings, and render.
+
+\begin{DoxyAuthor}{Author}
+Gabriele Franzetti (C) SUPSI \mbox{[}\href{mailto:gabriele.franzetti@student.supsi.ch}{\texttt{ gabriele.\+franzetti@student.\+supsi.\+ch}}\mbox{]} 
+
+Davide Maira (C) SUPSI \mbox{[}\href{mailto:davide.maira@student.supsi.ch}{\texttt{ davide.\+maira@student.\+supsi.\+ch}}\mbox{]} 
+
+Alex Chorniy (C) SUPSI \mbox{[}\href{mailto:alex.chorniy@student.supsi.ch}{\texttt{ alex.\+chorniy@student.\+supsi.\+ch}}\mbox{]} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5}\index{Texture@{Texture}!Texture@{Texture}}
+\index{Texture@{Texture}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{Texture()}{Texture()}}
+{\footnotesize\ttfamily \label{class_texture_a23a5db9257ff41b2a4f47f83d232a2c5} 
+Texture\+::\+Texture (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_texture}{Texture}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the texture. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_texture_a09c4bcb7462f64c1d20fa69dba3cee8a}\index{Texture@{Texture}!````~Texture@{\texorpdfstring{$\sim$}{\string~}Texture}}
+\index{````~Texture@{\texorpdfstring{$\sim$}{\string~}Texture}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Texture()}{\string~Texture()}}
+{\footnotesize\ttfamily \label{class_texture_a09c4bcb7462f64c1d20fa69dba3cee8a} 
+Texture\+::\texorpdfstring{$\sim$}{\string~}\+Texture (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for \doxylink{class_texture}{Texture}. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_texture_a80e143905655b173df5994300088ce35}\index{Texture@{Texture}!getHeight@{getHeight}}
+\index{getHeight@{getHeight}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{getHeight()}{getHeight()}}
+{\footnotesize\ttfamily \label{class_texture_a80e143905655b173df5994300088ce35} 
+int Texture\+::get\+Height (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the height of the texture. 
+
+\begin{DoxyReturn}{Returns}
+The height of the texture. 
+\end{DoxyReturn}
+\Hypertarget{class_texture_a91a6fd3355bc870194851514194daaab}\index{Texture@{Texture}!getWidth@{getWidth}}
+\index{getWidth@{getWidth}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{getWidth()}{getWidth()}}
+{\footnotesize\ttfamily \label{class_texture_a91a6fd3355bc870194851514194daaab} 
+int Texture\+::get\+Width (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the width of the texture. 
+
+\begin{DoxyReturn}{Returns}
+The width of the texture. 
+\end{DoxyReturn}
+\Hypertarget{class_texture_aa7c11bd1de04316ca1bff30f2ea9795e}\index{Texture@{Texture}!loadFromFile@{loadFromFile}}
+\index{loadFromFile@{loadFromFile}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{loadFromFile()}{loadFromFile()}}
+{\footnotesize\ttfamily \label{class_texture_aa7c11bd1de04316ca1bff30f2ea9795e} 
+bool Texture\+::load\+From\+File (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Path}{}\end{DoxyParamCaption})}
+
+
+
+Load texture from a file. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em file\+Path} & The file path of the texture. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of loading the texture. 
+\end{DoxyReturn}
+\Hypertarget{class_texture_a388ece5971e2b374b29c7aa384276ae7}\index{Texture@{Texture}!render@{render}}
+\index{render@{render}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_texture_a388ece5971e2b374b29c7aa384276ae7} 
+virtual bool Texture\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the texture. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix for rendering the object.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{class_eng_1_1_object_a54c868b192aaea779de983ea7eb0e7ab}{Eng\+::\+Object}}.
+
+\Hypertarget{class_texture_a6d0f8f5ac4889c9bee8c7493f7a98cbb}\index{Texture@{Texture}!setTextureId@{setTextureId}}
+\index{setTextureId@{setTextureId}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{setTextureId()}{setTextureId()}}
+{\footnotesize\ttfamily \label{class_texture_a6d0f8f5ac4889c9bee8c7493f7a98cbb} 
+void Texture\+::set\+Texture\+Id (\begin{DoxyParamCaption}\item[{std\+::string}]{texture\+Id}{}\end{DoxyParamCaption})}
+
+
+
+Set texture ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture\+Id} & The texture ID. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_texture_aa3e1c397d9a3162cb789b33977fb9f64}\index{Texture@{Texture}!setTextureSettings@{setTextureSettings}}
+\index{setTextureSettings@{setTextureSettings}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{setTextureSettings()}{setTextureSettings()}}
+{\footnotesize\ttfamily \label{class_texture_aa3e1c397d9a3162cb789b33977fb9f64} 
+void Texture\+::set\+Texture\+Settings (\begin{DoxyParamCaption}\item[{int}]{width}{, }\item[{int}]{height}{}\end{DoxyParamCaption})}
+
+
+
+Set texture settings (hypothetical example). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em width} & The width of the texture. \\
+\hline
+{\em height} & The height of the texture. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_texture_a047fe1eef09a76b18a33f4647c80abfb}\index{Texture@{Texture}!test@{test}}
+\index{test@{test}!Texture@{Texture}}
+\doxysubsubsection{\texorpdfstring{test()}{test()}}
+{\footnotesize\ttfamily \label{class_texture_a047fe1eef09a76b18a33f4647c80abfb} 
+static int Texture\+::test (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Test method for the texture. 
+
+\begin{DoxyReturn}{Returns}
+An integer indicating the result of the test. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{texture_8h}{texture.\+h}}\end{DoxyCompactItemize}

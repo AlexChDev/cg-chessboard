@@ -1,0 +1,58 @@
+\doxysection{material.\+h}
+\hypertarget{material_8h_source}{}\label{material_8h_source}\index{cg/engine/material.h@{cg/engine/material.h}}
+\mbox{\hyperlink{material_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00013\ \ \textcolor{comment}{//\ MATERIAL\ CLASS\ //}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_material_a137e987401b63eb7c6c27c3e38bc74b5}{Material}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_object}{Eng::Object}}\ \{}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \textcolor{comment}{//\ Constructor}}
+\DoxyCodeLine{00026\ \ \ \ \mbox{\hyperlink{class_material_a137e987401b63eb7c6c27c3e38bc74b5}{Material}}();}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00038\ \ \ \ \mbox{\hyperlink{class_material_a550c78c035998d8606aea5245ff31ee3}{Material}}(\textcolor{keyword}{const}\ std::string\ name,\ glm::vec4\ \_emission,\ glm::vec4\ \_ambient,\ glm::vec4\ \_diffuse,\ glm::vec4\ \_specular,\ \textcolor{keywordtype}{float}\ \_shininess);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00045\ \ \ \ \mbox{\hyperlink{class_material_a2c19452d71f54075df8f5405b03129f4}{\string~Material}}();}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00052\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_a329d0ae8403956a71b1d45b3284f7dd7}{setShininess}}(\textcolor{keywordtype}{float}\ shininess);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_a8914c063f8e6e5eab55b47c4b8004edb}{setEmission}}(glm::vec4\ emission);}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_abda7ab5c0a3640c17b23f65a87a5fe5e}{setAmbient}}(glm::vec4\ ambient);}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_a96ffbb01960c4d2229598206bfc0b226}{setDiffuse}}(glm::vec4\ diffuse);}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00080\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_aea4f58996e000294c1f16ec433b994e5}{setSpecular}}(glm::vec4\ specular);}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00087\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_material_a488caecdfd1e8fbcfed31bfc8c7c1c00}{setTexture}}(\mbox{\hyperlink{class_eng_1_1_texture}{Eng::Texture}}*\ texture);}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00094\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_material_a98367e6c3ff4f5da195cf4489b5edae9}{getEmission}}();}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00101\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_material_a5dd60583476a8d3e3398022b7fe5cd36}{getAmbient}}();}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00108\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_material_aacea5d2542fc837b58bfc37aaa677857}{getDiffuse}}();}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00115\ \ \ \ glm::vec4\ \mbox{\hyperlink{class_material_a59a0fb77d79ffa449bb4fe8304ee2a36}{getSpecular}}();}
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00122\ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_material_af4a4b75421a39120c621d26403ed2050}{getShininess}}();}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00129\ \ \ \ \mbox{\hyperlink{class_eng_1_1_texture}{Eng::Texture}}*\ \mbox{\hyperlink{class_material_a8463061a10c193e8b967834d585ce086}{getTexture}}();}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00138\ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_material_aa6a1aeb61699d8ea5b8e90e9aabd39cb}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00143\ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_material_a20f4e9b3fee09919574bf82d5a69c6c6}{test}}();}
+\DoxyCodeLine{00145\ \textcolor{keyword}{private}:\ \textcolor{comment}{//}}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \ \textcolor{comment}{//\ Material\ settings}}
+\DoxyCodeLine{00149\ \ \ \ glm::vec4\ emission;\ \ \ \ \ }
+\DoxyCodeLine{00150\ \ \ \ glm::vec4\ ambient;\ \ \ \ \ \ }
+\DoxyCodeLine{00151\ \ \ \ glm::vec4\ diffuse;\ \ \ \ \ \ }
+\DoxyCodeLine{00152\ \ \ \ glm::vec4\ specular;\ \ \ \ \ }
+\DoxyCodeLine{00153\ \ \ \ \textcolor{keywordtype}{float}\ shininess;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00154\ \ \ \ \mbox{\hyperlink{class_eng_1_1_texture}{Eng::Texture}}*\ texture;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00155\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,170 @@
+\doxysection{Camera Class Reference}
+\hypertarget{class_camera}{}\label{class_camera}\index{Camera@{Camera}}
+
+
+Represents a camera in a 3D environment.  
+
+
+
+
+{\ttfamily \#include $<$camera.\+h$>$}
+
+Inheritance diagram for Camera\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_camera}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_camera_a8ae63724d5c1e43576fad3ea49b1ef3d}{Camera}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_camera}{Camera} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_camera_ad1897942d0ccf91052386388a497349f}{\texorpdfstring{$\sim$}{\string~}\+Camera}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_camera}{Camera} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_camera_ac6b765e0e691b26bd6dda8744c678167}{get\+Inverse\+Camera\+Mat}} ()
+\begin{DoxyCompactList}\small\item\em Get the inverse transformation matrix of the camera. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_camera_a1e681d1be0d660219a1047f17c1f9112}{set\+User\+Transform}} (float x, float y, float z, float rx, float ry, float rz)
+\begin{DoxyCompactList}\small\item\em Set user-\/defined transformation for the camera. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}{Node}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}{\texorpdfstring{$\sim$}{\string~}\+Node}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}{get\+Transform}} () const
+\begin{DoxyCompactList}\small\item\em Get the transformation matrix of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89}{set\+Transform}} (glm\+::mat4 transform)
+\begin{DoxyCompactList}\small\item\em Sets the local transformation matrix of this node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}{get\+Final\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Get the final transformation matrix of the node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}{get\+Child\+At}} (int index)
+\begin{DoxyCompactList}\small\item\em Get the child node at a specific index. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}{get\+World\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Get the world position of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}{set\+World\+Position}} (glm\+::vec3 position)
+\begin{DoxyCompactList}\small\item\em Set the world position of the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}{add\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Add a child node to the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}{remove\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Remove a child node from the node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}{get\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the vector of child nodes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}{set\+Children}} (std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ children)
+\begin{DoxyCompactList}\small\item\em Set the vector of child nodes. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}{get\+Number\+Of\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}{get\+Parent}} ()
+\begin{DoxyCompactList}\small\item\em Get the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}{set\+Parent}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}parent)
+\begin{DoxyCompactList}\small\item\em Set the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}{set\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Set the scale factor of the node. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}{get\+Scale}} () const
+\begin{DoxyCompactList}\small\item\em Get the scale factor of the node. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a camera in a 3D environment. 
+
+This class inherits from \doxylink{class_node}{Node} and is responsible for handling camera-\/related operations. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_camera_a8ae63724d5c1e43576fad3ea49b1ef3d}\index{Camera@{Camera}!Camera@{Camera}}
+\index{Camera@{Camera}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{Camera()}{Camera()}}
+{\footnotesize\ttfamily \label{class_camera_a8ae63724d5c1e43576fad3ea49b1ef3d} 
+Camera\+::\+Camera (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor for the \doxylink{class_camera}{Camera} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the camera. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_camera_ad1897942d0ccf91052386388a497349f}\index{Camera@{Camera}!````~Camera@{\texorpdfstring{$\sim$}{\string~}Camera}}
+\index{````~Camera@{\texorpdfstring{$\sim$}{\string~}Camera}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Camera()}{\string~Camera()}}
+{\footnotesize\ttfamily \label{class_camera_ad1897942d0ccf91052386388a497349f} 
+Camera\+::\texorpdfstring{$\sim$}{\string~}\+Camera (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{class_camera}{Camera} class. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_camera_ac6b765e0e691b26bd6dda8744c678167}\index{Camera@{Camera}!getInverseCameraMat@{getInverseCameraMat}}
+\index{getInverseCameraMat@{getInverseCameraMat}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{getInverseCameraMat()}{getInverseCameraMat()}}
+{\footnotesize\ttfamily \label{class_camera_ac6b765e0e691b26bd6dda8744c678167} 
+glm\+::mat4 Camera\+::get\+Inverse\+Camera\+Mat (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the inverse transformation matrix of the camera. 
+
+\begin{DoxyReturn}{Returns}
+The inverse camera matrix. 
+\end{DoxyReturn}
+\Hypertarget{class_camera_a1e681d1be0d660219a1047f17c1f9112}\index{Camera@{Camera}!setUserTransform@{setUserTransform}}
+\index{setUserTransform@{setUserTransform}!Camera@{Camera}}
+\doxysubsubsection{\texorpdfstring{setUserTransform()}{setUserTransform()}}
+{\footnotesize\ttfamily \label{class_camera_a1e681d1be0d660219a1047f17c1f9112} 
+void Camera\+::set\+User\+Transform (\begin{DoxyParamCaption}\item[{float}]{x}{, }\item[{float}]{y}{, }\item[{float}]{z}{, }\item[{float}]{rx}{, }\item[{float}]{ry}{, }\item[{float}]{rz}{}\end{DoxyParamCaption})}
+
+
+
+Set user-\/defined transformation for the camera. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & Translation along the x-\/axis. \\
+\hline
+{\em y} & Translation along the y-\/axis. \\
+\hline
+{\em z} & Translation along the z-\/axis. \\
+\hline
+{\em rx} & Rotation around the x-\/axis (in degrees). \\
+\hline
+{\em ry} & Rotation around the y-\/axis (in degrees). \\
+\hline
+{\em rz} & Rotation around the z-\/axis (in degrees). \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{camera_8h}{camera.\+h}}\end{DoxyCompactItemize}

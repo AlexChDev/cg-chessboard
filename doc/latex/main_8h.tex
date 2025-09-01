@@ -1,0 +1,426 @@
+\doxysection{cg/client/main.h File Reference}
+\hypertarget{main_8h}{}\label{main_8h}\index{cg/client/main.h@{cg/client/main.h}}
+
+
+Header file for the main class.  
+
+
+{\ttfamily \#include "{}engine.\+h"{}}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$glm/glm.\+hpp$>$}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{main_8h_aced4b064f5e76d54e6a49698bf489df8}{determine\+Row\+From\+Square}} (const std\+::string \&square\+Name)
+\begin{DoxyCompactList}\small\item\em Determines the row in the position matrix of the chessboard. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8h_a9b5532d37a30ae02268fd3338d9ca036}{determine\+Column\+From\+Square}} (const std\+::string \&square\+Name)
+\begin{DoxyCompactList}\small\item\em Determines the col in the position matrix of the chessboard. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a4c91df416e0d66e5042be059d452a730}{load\+Board\+Squares}} ()
+\begin{DoxyCompactList}\small\item\em Load the position matrix of the chessboard. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8h_a0bfa4f4d97a8cddab177ea09ce595e1d}{determine\+Row\+From\+Piece}} (const std\+::string \&piece\+Name)
+\begin{DoxyCompactList}\small\item\em Determine the position of the piece\textquotesingle{}s row in the chessboard matrix. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8h_af4f5ff69b6969e51d7530f7dbdd3cc55}{determine\+Column\+From\+Piece}} (const std\+::string \&piece\+Name)
+\begin{DoxyCompactList}\small\item\em Determine the position of the piece\textquotesingle{}s col in the chessboard matrix. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_af7d54fcc49603b503643e1f25122f2fb}{load\+Chess\+Pieces}} ()
+\begin{DoxyCompactList}\small\item\em Load piece\textquotesingle{}s in the chessboard matrix. \end{DoxyCompactList}\item 
+std\+::vector$<$ int $>$ \mbox{\hyperlink{main_8h_ab35a5ed78b74f65b398fca6ebe5cb91a}{get\+Pawns\+Data\+From\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Retrieves pawn data based on the given ID. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a0d735056d121f9f143611df52cdcc098}{get\+Picked\+Object}} (\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}n, bool mouse\+Pressed)
+\begin{DoxyCompactList}\small\item\em Perform actions based on picked object and mouse state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a977bbb0eff2893b20fb72523dd7c3385}{make\+Object\+Blink}} (\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}obj)
+\begin{DoxyCompactList}\small\item\em Makes the specified object blink. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a17ba1f023464e5900f74c3ea25ba847a}{update\+Blinking}} (int value)
+\begin{DoxyCompactList}\small\item\em Update the blinking effect. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a490afaed687341d5d0a4d6f88e174574}{blink\+Light}} (int value)
+\begin{DoxyCompactList}\small\item\em Blink a light source. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{main_8h_a11c9ebd6c61919361f74a10863c83f4a}{get\+Separator}} ()
+\begin{DoxyCompactList}\small\item\em Get the separator string. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_af942459fff2c36542e80e2caf5b3118f}{handle\+Window\+Resize}} (int, int)
+\begin{DoxyCompactList}\small\item\em Handle window resize events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_ae65c58da9004dab19acf5351515ecc02}{update\+FPS}} (int value)
+\begin{DoxyCompactList}\small\item\em Update the frames per second (FPS) display. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a98b6108d51860c7bb7fd19202551aadc}{load\+Cameras}} ()
+\begin{DoxyCompactList}\small\item\em Load camera configurations. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_adad4addcdf386897fe250a09c2bd4cc0}{rotate\+Camera}} (int value)
+\begin{DoxyCompactList}\small\item\em Rotate the camera based on the given value. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a106fe933583fe89fdee2ef656f7cf6aa}{move\+Light}} (int value)
+\begin{DoxyCompactList}\small\item\em Rotate the \doxylink{class_point_light}{Point\+Light} around the center. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a4fd6b095b44ab5e10d56ff5db1e98237}{orbit\+Rotate\+Camera}} (int value)
+\begin{DoxyCompactList}\small\item\em Rotates the camera around the center in an orbital path based on the given value. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_af2c43e17abac3e98da236035b96d3361}{print\+Position}} (const glm\+::vec3 \&v)
+\begin{DoxyCompactList}\small\item\em Prints the position of the given 3D vector (DEBUG). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_ac83cd8167196272436d156f148654095}{special\+Callback}} (int key, int x, int y)
+\begin{DoxyCompactList}\small\item\em Callback function for special keys. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a0e1e7804a53f6d62efc72c9bdbec8571}{undo}} ()
+\begin{DoxyCompactList}\small\item\em Reverts the last action or operation. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_a93c48d6ed036e1a381be53ac67643284}{redo}} ()
+\begin{DoxyCompactList}\small\item\em Re-\/applies the last undone action or operation. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_aabe40237e86373b52cf2a259f7c8ce89}{keyboard\+Callback}} (unsigned char key, int x, int y)
+\begin{DoxyCompactList}\small\item\em Callback function for regular keyboard keys. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8h_affd62fa776a4c348f499ce73ecf397c3}{init}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Initialize the application. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file for the main class. 
+
+\begin{DoxyAuthor}{Author}
+Gabriele Franzetti (C) SUPSI \mbox{[}\href{mailto:gabriele.franzetti@student.supsi.ch}{\texttt{ gabriele.\+franzetti@student.\+supsi.\+ch}}\mbox{]} 
+
+Davide Maira (C) SUPSI \mbox{[}\href{mailto:davide.maira@student.supsi.ch}{\texttt{ davide.\+maira@student.\+supsi.\+ch}}\mbox{]} 
+
+Alex Chorniy (C) SUPSI \mbox{[}\href{mailto:alex.chorniy@student.supsi.ch}{\texttt{ alex.\+chorniy@student.\+supsi.\+ch}}\mbox{]} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8h_a490afaed687341d5d0a4d6f88e174574}\index{main.h@{main.h}!blinkLight@{blinkLight}}
+\index{blinkLight@{blinkLight}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{blinkLight()}{blinkLight()}}
+{\footnotesize\ttfamily \label{main_8h_a490afaed687341d5d0a4d6f88e174574} 
+void blink\+Light (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Blink a light source. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The blink effect value. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_af4f5ff69b6969e51d7530f7dbdd3cc55}\index{main.h@{main.h}!determineColumnFromPiece@{determineColumnFromPiece}}
+\index{determineColumnFromPiece@{determineColumnFromPiece}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{determineColumnFromPiece()}{determineColumnFromPiece()}}
+{\footnotesize\ttfamily \label{main_8h_af4f5ff69b6969e51d7530f7dbdd3cc55} 
+int determine\+Column\+From\+Piece (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{piece\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Determine the position of the piece\textquotesingle{}s col in the chessboard matrix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em piece\+Name} & Piece\+Name \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a9b5532d37a30ae02268fd3338d9ca036}\index{main.h@{main.h}!determineColumnFromSquare@{determineColumnFromSquare}}
+\index{determineColumnFromSquare@{determineColumnFromSquare}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{determineColumnFromSquare()}{determineColumnFromSquare()}}
+{\footnotesize\ttfamily \label{main_8h_a9b5532d37a30ae02268fd3338d9ca036} 
+int determine\+Column\+From\+Square (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{square\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Determines the col in the position matrix of the chessboard. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em square\+Name} & Square\+Name \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a0bfa4f4d97a8cddab177ea09ce595e1d}\index{main.h@{main.h}!determineRowFromPiece@{determineRowFromPiece}}
+\index{determineRowFromPiece@{determineRowFromPiece}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{determineRowFromPiece()}{determineRowFromPiece()}}
+{\footnotesize\ttfamily \label{main_8h_a0bfa4f4d97a8cddab177ea09ce595e1d} 
+int determine\+Row\+From\+Piece (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{piece\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Determine the position of the piece\textquotesingle{}s row in the chessboard matrix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em piece\+Name} & Piece\+Name \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_aced4b064f5e76d54e6a49698bf489df8}\index{main.h@{main.h}!determineRowFromSquare@{determineRowFromSquare}}
+\index{determineRowFromSquare@{determineRowFromSquare}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{determineRowFromSquare()}{determineRowFromSquare()}}
+{\footnotesize\ttfamily \label{main_8h_aced4b064f5e76d54e6a49698bf489df8} 
+int determine\+Row\+From\+Square (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{square\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Determines the row in the position matrix of the chessboard. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em square\+Name} & Square\+Name \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ab35a5ed78b74f65b398fca6ebe5cb91a}\index{main.h@{main.h}!getPawnsDataFromId@{getPawnsDataFromId}}
+\index{getPawnsDataFromId@{getPawnsDataFromId}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{getPawnsDataFromId()}{getPawnsDataFromId()}}
+{\footnotesize\ttfamily \label{main_8h_ab35a5ed78b74f65b398fca6ebe5cb91a} 
+std\+::vector$<$ int $>$ get\+Pawns\+Data\+From\+Id (\begin{DoxyParamCaption}\item[{unsigned int}]{id}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves pawn data based on the given ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & The identifier for the pawn. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The data associated with the pawn identified by the ID (i, j, color). 
+\end{DoxyReturn}
+\Hypertarget{main_8h_a0d735056d121f9f143611df52cdcc098}\index{main.h@{main.h}!getPickedObject@{getPickedObject}}
+\index{getPickedObject@{getPickedObject}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{getPickedObject()}{getPickedObject()}}
+{\footnotesize\ttfamily \label{main_8h_a0d735056d121f9f143611df52cdcc098} 
+void get\+Picked\+Object (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}}]{n}{, }\item[{bool}]{mouse\+Pressed}{}\end{DoxyParamCaption})}
+
+
+
+Perform actions based on picked object and mouse state. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & The picked node. \\
+\hline
+{\em mouse\+Pressed} & The state of the mouse button. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a11c9ebd6c61919361f74a10863c83f4a}\index{main.h@{main.h}!getSeparator@{getSeparator}}
+\index{getSeparator@{getSeparator}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{getSeparator()}{getSeparator()}}
+{\footnotesize\ttfamily \label{main_8h_a11c9ebd6c61919361f74a10863c83f4a} 
+std\+::string get\+Separator (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the separator string. 
+
+\begin{DoxyReturn}{Returns}
+The separator string. 
+\end{DoxyReturn}
+\Hypertarget{main_8h_af942459fff2c36542e80e2caf5b3118f}\index{main.h@{main.h}!handleWindowResize@{handleWindowResize}}
+\index{handleWindowResize@{handleWindowResize}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{handleWindowResize()}{handleWindowResize()}}
+{\footnotesize\ttfamily \label{main_8h_af942459fff2c36542e80e2caf5b3118f} 
+void handle\+Window\+Resize (\begin{DoxyParamCaption}\item[{int}]{}{, }\item[{int}]{}{}\end{DoxyParamCaption})}
+
+
+
+Handle window resize events. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em w} & The new width of the window. \\
+\hline
+{\em h} & The new height of the window. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_affd62fa776a4c348f499ce73ecf397c3}\index{main.h@{main.h}!init@{init}}
+\index{init@{init}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily \label{main_8h_affd62fa776a4c348f499ce73ecf397c3} 
+void init (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\mbox{[}$\,$\mbox{]}}\end{DoxyParamCaption})}
+
+
+
+Initialize the application. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em argc} & The number of command line arguments. \\
+\hline
+{\em argv} & The array of command line arguments. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_aabe40237e86373b52cf2a259f7c8ce89}\index{main.h@{main.h}!keyboardCallback@{keyboardCallback}}
+\index{keyboardCallback@{keyboardCallback}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{keyboardCallback()}{keyboardCallback()}}
+{\footnotesize\ttfamily \label{main_8h_aabe40237e86373b52cf2a259f7c8ce89} 
+void keyboard\+Callback (\begin{DoxyParamCaption}\item[{unsigned char}]{key}{, }\item[{int}]{x}{, }\item[{int}]{y}{}\end{DoxyParamCaption})}
+
+
+
+Callback function for regular keyboard keys. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The pressed key. \\
+\hline
+{\em x} & The x-\/coordinate of the mouse. \\
+\hline
+{\em y} & The y-\/coordinate of the mouse. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a4c91df416e0d66e5042be059d452a730}\index{main.h@{main.h}!loadBoardSquares@{loadBoardSquares}}
+\index{loadBoardSquares@{loadBoardSquares}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{loadBoardSquares()}{loadBoardSquares()}}
+{\footnotesize\ttfamily \label{main_8h_a4c91df416e0d66e5042be059d452a730} 
+void load\+Board\+Squares (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Load the position matrix of the chessboard. 
+
+\Hypertarget{main_8h_a98b6108d51860c7bb7fd19202551aadc}\index{main.h@{main.h}!loadCameras@{loadCameras}}
+\index{loadCameras@{loadCameras}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{loadCameras()}{loadCameras()}}
+{\footnotesize\ttfamily \label{main_8h_a98b6108d51860c7bb7fd19202551aadc} 
+void load\+Cameras (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Load camera configurations. 
+
+\Hypertarget{main_8h_af7d54fcc49603b503643e1f25122f2fb}\index{main.h@{main.h}!loadChessPieces@{loadChessPieces}}
+\index{loadChessPieces@{loadChessPieces}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{loadChessPieces()}{loadChessPieces()}}
+{\footnotesize\ttfamily \label{main_8h_af7d54fcc49603b503643e1f25122f2fb} 
+void load\+Chess\+Pieces (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Load piece\textquotesingle{}s in the chessboard matrix. 
+
+\Hypertarget{main_8h_a977bbb0eff2893b20fb72523dd7c3385}\index{main.h@{main.h}!makeObjectBlink@{makeObjectBlink}}
+\index{makeObjectBlink@{makeObjectBlink}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{makeObjectBlink()}{makeObjectBlink()}}
+{\footnotesize\ttfamily \label{main_8h_a977bbb0eff2893b20fb72523dd7c3385} 
+void make\+Object\+Blink (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}} \texorpdfstring{$\ast$}{*}}]{obj}{}\end{DoxyParamCaption})}
+
+
+
+Makes the specified object blink. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em obj} & Pointer to the object (node) that should blink. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a106fe933583fe89fdee2ef656f7cf6aa}\index{main.h@{main.h}!moveLight@{moveLight}}
+\index{moveLight@{moveLight}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{moveLight()}{moveLight()}}
+{\footnotesize\ttfamily \label{main_8h_a106fe933583fe89fdee2ef656f7cf6aa} 
+void move\+Light (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Rotate the \doxylink{class_point_light}{Point\+Light} around the center. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The rotation value. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a4fd6b095b44ab5e10d56ff5db1e98237}\index{main.h@{main.h}!orbitRotateCamera@{orbitRotateCamera}}
+\index{orbitRotateCamera@{orbitRotateCamera}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{orbitRotateCamera()}{orbitRotateCamera()}}
+{\footnotesize\ttfamily \label{main_8h_a4fd6b095b44ab5e10d56ff5db1e98237} 
+void orbit\+Rotate\+Camera (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Rotates the camera around the center in an orbital path based on the given value. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The rotation value, which determines the angular step for the camera\textquotesingle{}s movement. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_af2c43e17abac3e98da236035b96d3361}\index{main.h@{main.h}!printPosition@{printPosition}}
+\index{printPosition@{printPosition}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{printPosition()}{printPosition()}}
+{\footnotesize\ttfamily \label{main_8h_af2c43e17abac3e98da236035b96d3361} 
+void print\+Position (\begin{DoxyParamCaption}\item[{const glm\+::vec3 \&}]{v}{}\end{DoxyParamCaption})}
+
+
+
+Prints the position of the given 3D vector (DEBUG). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & The 3D vector representing the position to be printed. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a93c48d6ed036e1a381be53ac67643284}\index{main.h@{main.h}!redo@{redo}}
+\index{redo@{redo}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{redo()}{redo()}}
+{\footnotesize\ttfamily \label{main_8h_a93c48d6ed036e1a381be53ac67643284} 
+void redo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Re-\/applies the last undone action or operation. 
+
+\Hypertarget{main_8h_adad4addcdf386897fe250a09c2bd4cc0}\index{main.h@{main.h}!rotateCamera@{rotateCamera}}
+\index{rotateCamera@{rotateCamera}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{rotateCamera()}{rotateCamera()}}
+{\footnotesize\ttfamily \label{main_8h_adad4addcdf386897fe250a09c2bd4cc0} 
+void rotate\+Camera (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Rotate the camera based on the given value. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The rotation value. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ac83cd8167196272436d156f148654095}\index{main.h@{main.h}!specialCallback@{specialCallback}}
+\index{specialCallback@{specialCallback}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{specialCallback()}{specialCallback()}}
+{\footnotesize\ttfamily \label{main_8h_ac83cd8167196272436d156f148654095} 
+void special\+Callback (\begin{DoxyParamCaption}\item[{int}]{key}{, }\item[{int}]{x}{, }\item[{int}]{y}{}\end{DoxyParamCaption})}
+
+
+
+Callback function for special keys. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The pressed key. \\
+\hline
+{\em x} & The x-\/coordinate of the mouse. \\
+\hline
+{\em y} & The y-\/coordinate of the mouse. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a0e1e7804a53f6d62efc72c9bdbec8571}\index{main.h@{main.h}!undo@{undo}}
+\index{undo@{undo}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{undo()}{undo()}}
+{\footnotesize\ttfamily \label{main_8h_a0e1e7804a53f6d62efc72c9bdbec8571} 
+void undo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Reverts the last action or operation. 
+
+\Hypertarget{main_8h_a17ba1f023464e5900f74c3ea25ba847a}\index{main.h@{main.h}!updateBlinking@{updateBlinking}}
+\index{updateBlinking@{updateBlinking}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{updateBlinking()}{updateBlinking()}}
+{\footnotesize\ttfamily \label{main_8h_a17ba1f023464e5900f74c3ea25ba847a} 
+void update\+Blinking (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Update the blinking effect. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The update value. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ae65c58da9004dab19acf5351515ecc02}\index{main.h@{main.h}!updateFPS@{updateFPS}}
+\index{updateFPS@{updateFPS}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{updateFPS()}{updateFPS()}}
+{\footnotesize\ttfamily \label{main_8h_ae65c58da9004dab19acf5351515ecc02} 
+void update\+FPS (\begin{DoxyParamCaption}\item[{int}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Update the frames per second (FPS) display. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The update value. \\
+\hline
+\end{DoxyParams}

@@ -1,0 +1,34 @@
+\doxysection{list.\+h}
+\hypertarget{list_8h_source}{}\label{list_8h_source}\index{cg/engine/list.h@{cg/engine/list.h}}
+\mbox{\hyperlink{list_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once\ }}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00012\ \ \textcolor{comment}{//\ LIST\ CLASS\ //}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{class\ }\mbox{\hyperlink{engine_8h_a2ef14742296b6d1fdaf5e70dfdd60996}{ENG\_API}}\ \mbox{\hyperlink{class_list_a64d878a92d11f7c63c70cbe4e7dd4176}{List}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_eng_1_1_object}{Eng::Object}}\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \mbox{\hyperlink{class_list_a64d878a92d11f7c63c70cbe4e7dd4176}{List}}()\ \{\}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00030\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_list_ac062245c1c0b16ada0b0ab79aeb655aa}{addEntry}}(\mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ node);}
+\DoxyCodeLine{00031\ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_list_a641ff7f136cde24b413c1e845765ab9c}{popEntry}}();}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00044\ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_list_aea0c5b08ce4c8177bf7b9aefd786fb14}{render}}(glm::mat4\ transform)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00052\ \ \ \ \mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ \mbox{\hyperlink{class_list_a37ea290e00426b2ac0b8f31eea266807}{getObject}}(\textcolor{keywordtype}{int}\ index);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00059\ \ \ \ \mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ \mbox{\hyperlink{class_list_a40c0b5a90996c1d6fd54ab7df11963a4}{getObjectById}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00066\ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_list_a86141be078d5fac15c1b7f402173a30f}{size}}();}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00071\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_list_a9b8b81f8fe10f4f6f4ab098d7c1e8a50}{removeById}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00077\ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_list_ae8f6fe7b273289f5c2ff6ccea8824cec}{addNode}}(\mbox{\hyperlink{class_eng_1_1_node}{Eng::Node}}*\ node);}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00080\ \ \ \ std::list<Eng::Node*>\ objectsList;\ }
+\DoxyCodeLine{00081\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,386 @@
+\doxysection{Light Class Reference}
+\hypertarget{class_light}{}\label{class_light}\index{Light@{Light}}
+
+
+Represents a light source in a 3D scene.  
+
+
+
+
+{\ttfamily \#include $<$light.\+h$>$}
+
+Inheritance diagram for Light\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_light}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_light_a32249e4288af2ff645eb625abc986b64}{Light}} (const std\+::string name, const int light\+Number, const glm\+::vec4 ambient, const glm\+::vec4 diffuse, const glm\+::vec4 specular)
+\begin{DoxyCompactList}\small\item\em Constructor for \doxylink{class_light}{Light} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_light_ad0e59fad13bb6cfadc25b2c477e9ddc7}{\texorpdfstring{$\sim$}{\string~}\+Light}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_light}{Light} class. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_light_a7f659b7e2d8e59ea62ca3023dc7a0e30}{get\+Light\+Number}} ()
+\begin{DoxyCompactList}\small\item\em Get the light number associated with the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_aa0cc18ee7ed2722617d1973459b53ca7}{set\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Set the position of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_a589aeaae4691f87565b3377808194c18}{set\+Position}} (glm\+::vec4 pos)
+\begin{DoxyCompactList}\small\item\em Set the position of the light. \end{DoxyCompactList}\item 
+glm\+::vec4 \mbox{\hyperlink{class_light_a1adb137688bc9a8f6a0ef25ad326ae53}{get\+Position}} ()
+\begin{DoxyCompactList}\small\item\em Get the position of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_light_aa9de75c23f9f063a546340b422a5fa1e}{get\+Constant\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the constant attenuation coefficient of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_light_a7435f2024c32532f44c3e9979e4071d3}{get\+Linear\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the linear attenuation coefficient of the light. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_light_a624db659ae6ee57e4ac28ae8292a847d}{get\+Quadratic\+Attenuation}} ()
+\begin{DoxyCompactList}\small\item\em Get the quadratic attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_a5caf909aed80098a62f1c770630972a8}{set\+Constant\+Attenuation}} (float constant\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the constant attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_ab9647c2eaaa8a4d84a39dbb8d4958f4d}{set\+Linear\+Attenuation}} (float linear\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the linear attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_a6353db1df57f494232e7c04f65228b65}{set\+Quadratic\+Attenuation}} (float quadratic\+Attenuation)
+\begin{DoxyCompactList}\small\item\em Set the quadratic attenuation coefficient of the light. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_light_aef588141d6c5185b4ce25cf58669ed2b}{set\+Intensity}} (float intensity)
+\begin{DoxyCompactList}\small\item\em Set the intensity of the light. \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{class_light_af3e8009e6b15b506bc2b2c21c91084cf}{render}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Render function for the light. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_light_ad19d60d490c1aae195a263ea1fbed577}{set\+Transform}} (glm\+::mat4 transform) override
+\begin{DoxyCompactList}\small\item\em Set the transformation matrix for the light. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_eng_1_1_node_a15e8553cb8e55e5109d8e46c721e6247}{Node}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node_a772ef1d2a3457ee5523bc5b6243ee368}{\texorpdfstring{$\sim$}{\string~}\+Node}} ()
+\begin{DoxyCompactList}\small\item\em Destructor for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_ac6c36ad7e51fcdfb25f733b4eea61846}{get\+Transform}} () const
+\begin{DoxyCompactList}\small\item\em Get the transformation matrix of the node. \end{DoxyCompactList}\item 
+glm\+::mat4 \mbox{\hyperlink{class_eng_1_1_node_a958deb8fd64a6b6206633cb209f4ecef}{get\+Final\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Get the final transformation matrix of the node. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_ab7c6c014977d8f8f0a8be14b16228a29}{get\+Child\+At}} (int index)
+\begin{DoxyCompactList}\small\item\em Get the child node at a specific index. \end{DoxyCompactList}\item 
+glm\+::vec3 \mbox{\hyperlink{class_eng_1_1_node_ae918122480393d0ea48e9fd3a8ec642c}{get\+World\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Get the world position of the node. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_eng_1_1_node_a5048ab70efef40aa268e6356de4578a5}{set\+World\+Position}} (glm\+::vec3 position)
+\begin{DoxyCompactList}\small\item\em Set the world position of the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a6afc869a5c81568c952e75ef11482249}{add\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Add a child node to the node. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_eng_1_1_node_a488ae2d672624a47bbbef369308cc144}{remove\+Child}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}child)
+\begin{DoxyCompactList}\small\item\em Remove a child node from the node. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{class_eng_1_1_node_a32efc3fc5e736c1c3d0e035c9d1b2a36}{get\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the vector of child nodes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a39d2e27f7f9025bed72983f606a7b62a}{set\+Children}} (std\+::vector$<$ \mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} $>$ children)
+\begin{DoxyCompactList}\small\item\em Set the vector of child nodes. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_node_a41de51679b8d088b33e956d5e12a1d16}{get\+Number\+Of\+Children}} ()
+\begin{DoxyCompactList}\small\item\em Get the number of child nodes. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{class_eng_1_1_node_a5040183686ab123bdbd02e9a7dc5fbc8}{get\+Parent}} ()
+\begin{DoxyCompactList}\small\item\em Get the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a024e6e96a6f3ead9cc15ce0cc6f73104}{set\+Parent}} (\mbox{\hyperlink{class_eng_1_1_node}{Node}} \texorpdfstring{$\ast$}{*}parent)
+\begin{DoxyCompactList}\small\item\em Set the parent node. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_node_a440702a5f781a69a0fab607dbf0edb7c}{set\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Set the scale factor of the node. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{class_eng_1_1_node_a73ef0b76a78914fd061bec980e92ca9e}{get\+Scale}} () const
+\begin{DoxyCompactList}\small\item\em Get the scale factor of the node. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_acdba32f400329dcbc932a6075cb0678c}{get\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Gets the ID of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_ae349580e993e71ed8a292a9c3002d877}{set\+Id}} (unsigned int id)
+\begin{DoxyCompactList}\small\item\em Set the ID of the object. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_eng_1_1_object_a6150b486143af681b86c6c3ac0963dba}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Gets the name of the object. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_eng_1_1_object_a429e1736334d92c264c13c2d0b61356e}{set\+Name}} (std\+::string name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the object. \end{DoxyCompactList}\item 
+unsigned int \mbox{\hyperlink{class_eng_1_1_object_aac724c0404a0a366fb7e725d32a021f0}{get\+Next\+Id}} ()
+\begin{DoxyCompactList}\small\item\em Static method to get the next available ID for an object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_light_a01a7393aa7e65770931e226a844d406b}{get\+Next\+Light\+Number}} ()
+\begin{DoxyCompactList}\small\item\em Get the next available light number. \end{DoxyCompactList}\item 
+static int \mbox{\hyperlink{class_light_a83d6a0f0f6cca59c236b89d694aa8bbb}{test}} ()
+\begin{DoxyCompactList}\small\item\em Perform a test operation for the \doxylink{class_light}{Light} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions inherited from \mbox{\hyperlink{class_eng_1_1_node}{Eng\+::\+Node}}}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_eng_1_1_node_a563487fff96d293499c52d4b733fecab}{test}} ()
+\begin{DoxyCompactList}\small\item\em Test method for the \doxylink{class_eng_1_1_node}{Node} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Static Public Attributes inherited from \mbox{\hyperlink{class_eng_1_1_object}{Eng\+::\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int \mbox{\hyperlink{class_eng_1_1_object_a7e1db7941e70738e21ecb5dc7567e014}{id\+Counter}}
+\begin{DoxyCompactList}\small\item\em Counter for generating unique IDs. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a light source in a 3D scene. 
+
+Inherits from the \doxylink{class_node}{Node} class. This class encapsulates properties and behaviors of a light source, including ambient, diffuse, and specular lighting components, as well as attenuation factors. It also supports setting and getting the light\textquotesingle{}s position in the scene. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_light_a32249e4288af2ff645eb625abc986b64}\index{Light@{Light}!Light@{Light}}
+\index{Light@{Light}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{Light()}{Light()}}
+{\footnotesize\ttfamily \label{class_light_a32249e4288af2ff645eb625abc986b64} 
+Light\+::\+Light (\begin{DoxyParamCaption}\item[{const std\+::string}]{name}{, }\item[{const int}]{light\+Number}{, }\item[{const glm\+::vec4}]{ambient}{, }\item[{const glm\+::vec4}]{diffuse}{, }\item[{const glm\+::vec4}]{specular}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for \doxylink{class_light}{Light} class. 
+
+Initializes a new instance of the \doxylink{class_light}{Light} class with specified properties.
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & A std\+::string representing the name of the light. \\
+\hline
+{\em light\+Number} & An integer representing the light number in the scene. \\
+\hline
+{\em ambient} & A glm\+::vec4 representing the ambient color of the light. \\
+\hline
+{\em diffuse} & A glm\+::vec4 representing the diffuse color of the light. \\
+\hline
+{\em specular} & A glm\+::vec4 representing the specular color of the light. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_ad0e59fad13bb6cfadc25b2c477e9ddc7}\index{Light@{Light}!````~Light@{\texorpdfstring{$\sim$}{\string~}Light}}
+\index{````~Light@{\texorpdfstring{$\sim$}{\string~}Light}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Light()}{\string~Light()}}
+{\footnotesize\ttfamily \label{class_light_ad0e59fad13bb6cfadc25b2c477e9ddc7} 
+Light\+::\texorpdfstring{$\sim$}{\string~}\+Light (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destructor for the \doxylink{class_light}{Light} class. 
+
+Cleans up resources used by the \doxylink{class_light}{Light} instance. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_light_aa9de75c23f9f063a546340b422a5fa1e}\index{Light@{Light}!getConstantAttenuation@{getConstantAttenuation}}
+\index{getConstantAttenuation@{getConstantAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getConstantAttenuation()}{getConstantAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_aa9de75c23f9f063a546340b422a5fa1e} 
+float Light\+::get\+Constant\+Attenuation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the constant attenuation coefficient of the light. 
+
+\begin{DoxyReturn}{Returns}
+The constant attenuation coefficient. 
+\end{DoxyReturn}
+\Hypertarget{class_light_a7f659b7e2d8e59ea62ca3023dc7a0e30}\index{Light@{Light}!getLightNumber@{getLightNumber}}
+\index{getLightNumber@{getLightNumber}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getLightNumber()}{getLightNumber()}}
+{\footnotesize\ttfamily \label{class_light_a7f659b7e2d8e59ea62ca3023dc7a0e30} 
+int Light\+::get\+Light\+Number (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the light number associated with the light. 
+
+\begin{DoxyReturn}{Returns}
+The light number. 
+\end{DoxyReturn}
+\Hypertarget{class_light_a7435f2024c32532f44c3e9979e4071d3}\index{Light@{Light}!getLinearAttenuation@{getLinearAttenuation}}
+\index{getLinearAttenuation@{getLinearAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getLinearAttenuation()}{getLinearAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_a7435f2024c32532f44c3e9979e4071d3} 
+float Light\+::get\+Linear\+Attenuation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the linear attenuation coefficient of the light. 
+
+\begin{DoxyReturn}{Returns}
+The linear attenuation coefficient. 
+\end{DoxyReturn}
+\Hypertarget{class_light_a01a7393aa7e65770931e226a844d406b}\index{Light@{Light}!getNextLightNumber@{getNextLightNumber}}
+\index{getNextLightNumber@{getNextLightNumber}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getNextLightNumber()}{getNextLightNumber()}}
+{\footnotesize\ttfamily \label{class_light_a01a7393aa7e65770931e226a844d406b} 
+static int Light\+::get\+Next\+Light\+Number (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Get the next available light number. 
+
+\begin{DoxyReturn}{Returns}
+The next available light number. 
+\end{DoxyReturn}
+\Hypertarget{class_light_a1adb137688bc9a8f6a0ef25ad326ae53}\index{Light@{Light}!getPosition@{getPosition}}
+\index{getPosition@{getPosition}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getPosition()}{getPosition()}}
+{\footnotesize\ttfamily \label{class_light_a1adb137688bc9a8f6a0ef25ad326ae53} 
+glm\+::vec4 Light\+::get\+Position (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the position of the light. 
+
+\begin{DoxyReturn}{Returns}
+The position of the light. 
+\end{DoxyReturn}
+\Hypertarget{class_light_a624db659ae6ee57e4ac28ae8292a847d}\index{Light@{Light}!getQuadraticAttenuation@{getQuadraticAttenuation}}
+\index{getQuadraticAttenuation@{getQuadraticAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{getQuadraticAttenuation()}{getQuadraticAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_a624db659ae6ee57e4ac28ae8292a847d} 
+float Light\+::get\+Quadratic\+Attenuation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Get the quadratic attenuation coefficient of the light. 
+
+\begin{DoxyReturn}{Returns}
+The quadratic attenuation coefficient. 
+\end{DoxyReturn}
+\Hypertarget{class_light_af3e8009e6b15b506bc2b2c21c91084cf}\index{Light@{Light}!render@{render}}
+\index{render@{render}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_light_af3e8009e6b15b506bc2b2c21c91084cf} 
+virtual bool Light\+::render (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Render function for the light. 
+
+This function renders the light based on the given transformation matrix.
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The transformation matrix for rendering the light.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A boolean indicating the success of the rendering operation. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{class_eng_1_1_node_ac33bc3c7d16d7bee716228f6a7caea82}{Eng\+::\+Node}}.
+
+\Hypertarget{class_light_a5caf909aed80098a62f1c770630972a8}\index{Light@{Light}!setConstantAttenuation@{setConstantAttenuation}}
+\index{setConstantAttenuation@{setConstantAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setConstantAttenuation()}{setConstantAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_a5caf909aed80098a62f1c770630972a8} 
+void Light\+::set\+Constant\+Attenuation (\begin{DoxyParamCaption}\item[{float}]{constant\+Attenuation}{}\end{DoxyParamCaption})}
+
+
+
+Set the constant attenuation coefficient of the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em constant\+Attenuation} & The new constant attenuation coefficient. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_aef588141d6c5185b4ce25cf58669ed2b}\index{Light@{Light}!setIntensity@{setIntensity}}
+\index{setIntensity@{setIntensity}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setIntensity()}{setIntensity()}}
+{\footnotesize\ttfamily \label{class_light_aef588141d6c5185b4ce25cf58669ed2b} 
+void Light\+::set\+Intensity (\begin{DoxyParamCaption}\item[{float}]{intensity}{}\end{DoxyParamCaption})}
+
+
+
+Set the intensity of the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em intensity} & The new intensity of the light. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_ab9647c2eaaa8a4d84a39dbb8d4958f4d}\index{Light@{Light}!setLinearAttenuation@{setLinearAttenuation}}
+\index{setLinearAttenuation@{setLinearAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setLinearAttenuation()}{setLinearAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_ab9647c2eaaa8a4d84a39dbb8d4958f4d} 
+void Light\+::set\+Linear\+Attenuation (\begin{DoxyParamCaption}\item[{float}]{linear\+Attenuation}{}\end{DoxyParamCaption})}
+
+
+
+Set the linear attenuation coefficient of the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em linear\+Attenuation} & The new linear attenuation coefficient. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_aa0cc18ee7ed2722617d1973459b53ca7}\index{Light@{Light}!setPosition@{setPosition}}
+\index{setPosition@{setPosition}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setPosition()}{setPosition()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_light_aa0cc18ee7ed2722617d1973459b53ca7} 
+void Light\+::set\+Position (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Set the position of the light. 
+
+\Hypertarget{class_light_a589aeaae4691f87565b3377808194c18}\index{Light@{Light}!setPosition@{setPosition}}
+\index{setPosition@{setPosition}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setPosition()}{setPosition()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_light_a589aeaae4691f87565b3377808194c18} 
+void Light\+::set\+Position (\begin{DoxyParamCaption}\item[{glm\+::vec4}]{pos}{}\end{DoxyParamCaption})}
+
+
+
+Set the position of the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & The new position of the light. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_a6353db1df57f494232e7c04f65228b65}\index{Light@{Light}!setQuadraticAttenuation@{setQuadraticAttenuation}}
+\index{setQuadraticAttenuation@{setQuadraticAttenuation}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setQuadraticAttenuation()}{setQuadraticAttenuation()}}
+{\footnotesize\ttfamily \label{class_light_a6353db1df57f494232e7c04f65228b65} 
+void Light\+::set\+Quadratic\+Attenuation (\begin{DoxyParamCaption}\item[{float}]{quadratic\+Attenuation}{}\end{DoxyParamCaption})}
+
+
+
+Set the quadratic attenuation coefficient of the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em quadratic\+Attenuation} & The new quadratic attenuation coefficient. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_light_ad19d60d490c1aae195a263ea1fbed577}\index{Light@{Light}!setTransform@{setTransform}}
+\index{setTransform@{setTransform}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{setTransform()}{setTransform()}}
+{\footnotesize\ttfamily \label{class_light_ad19d60d490c1aae195a263ea1fbed577} 
+virtual void Light\+::set\+Transform (\begin{DoxyParamCaption}\item[{glm\+::mat4}]{transform}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Set the transformation matrix for the light. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em transform} & The new transformation matrix for the light. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{class_eng_1_1_node_a75ef09045b280ec5ac3637c615e26b89}{Eng\+::\+Node}}.
+
+\Hypertarget{class_light_a83d6a0f0f6cca59c236b89d694aa8bbb}\index{Light@{Light}!test@{test}}
+\index{test@{test}!Light@{Light}}
+\doxysubsubsection{\texorpdfstring{test()}{test()}}
+{\footnotesize\ttfamily \label{class_light_a83d6a0f0f6cca59c236b89d694aa8bbb} 
+static int Light\+::test (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Perform a test operation for the \doxylink{class_light}{Light} class. 
+
+\begin{DoxyReturn}{Returns}
+An integer indicating the result of the test. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+cg/engine/\mbox{\hyperlink{light_8h}{light.\+h}}\end{DoxyCompactItemize}
